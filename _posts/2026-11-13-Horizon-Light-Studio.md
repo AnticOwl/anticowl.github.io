@@ -9,10 +9,52 @@ tags: Screenshooting
 
 Horizon Light Studio and Poses **0.69** lets you place spotlights and omnidirectional lights inside Horizon’s photo mode. You can light Aloy from one camera position, move back to frame the portrait, and leave the light exactly where you placed it. The same in-game panel works in both games. Switch between **Lights** and **Poses** to adjust lighting, body bones, facial controls and animation frames. This guide was updated on **29 November 2026** for the 0.69 prototype.
 
-| Supported Windows game | Game build |
-| --- | --- |
-| Horizon Zero Dawn Remastered | 1.5.89.0 |
-| Horizon Forbidden West Complete Edition | 1.5.80.0 |
+<style>
+.horizon-table {
+    overflow: auto;
+    width: 100%;
+}
+
+.horizon-table table {
+    border: 1px solid #dededf;
+    height: 100%;
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    border-spacing: 1px;
+    text-align: left;
+}
+
+.horizon-table caption {
+    caption-side: top;
+    text-align: left;
+}
+
+.horizon-table th {
+    border: 1px solid #dededf;
+    background-color: #eceff1;
+    color: #000000;
+    padding: 5px;
+}
+
+.horizon-table td {
+    border: 1px solid #dededf;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 5px;
+}
+.horizon-table th, .horizon-table td { vertical-align: top; overflow-wrap: anywhere; }
+</style>
+
+<div class="horizon-table" role="region" aria-label="Supported Windows game table" tabindex="0">
+<table>
+<thead><tr><th scope="col">Supported Windows game</th><th scope="col">Game build</th></tr></thead>
+<tbody>
+<tr><td>Horizon Zero Dawn Remastered</td><td>1.5.89.0</td></tr>
+<tr><td>Horizon Forbidden West Complete Edition</td><td>1.5.80.0</td></tr>
+</tbody>
+</table>
+</div>
 
 [Set up the tool](#setup) · [Light your first portrait](#portrait) · [Position a light](#position) · [Control exposure](#exposure) · [Light settings](#settings) · [Body and face](#poses) · [Bone colors](#bone-colors) · [Facial controls](#face) · [Save and load](#save-poses) · [Finish or troubleshoot](#finish)
 
@@ -45,14 +87,19 @@ The native photo-mode camera is sufficient. If you use Frans Bouma’s camera to
 
 Use the dropdown beside **+ Spot** or **+ Omni** to select an existing light of that type. The **Name** field identifies the light currently being edited. Both types share a pool of **32 lights**. **Duplicate** creates a copy you can reposition. **Enabled** lets you compare a light on and off while retaining its settings.
 
-| Control | How to use it |
-| --- | --- |
-| **Move to camera** | Select a light, put the camera where you want the lamp and aim at the subject. Click once to copy the camera position and orientation. The local rotation offsets reset to zero. Move the camera away again to inspect the light. |
-| **XYZ** | Edit the light’s world position numerically. This is useful for matching a placement or moving the light along a single axis. |
-| **P / Y / R** | Adjust pitch, yaw and roll in degrees. Pitch tilts the spot, yaw turns it sideways and roll rotates it around its aim. Roll can be hard to see on a circular beam. |
-| **Gizmos → Move / Rotate / Both** | Drag a colored world axis to translate the selected light, a square to move in a plane, or a ring to rotate it. **Both** shows the translation and rotation handles together. Hold **Alt** while dragging for finer control. Move the camera away from a newly created light to see its handles. |
-| **Light shape** | Shows the spot cone or the omni’s radius as a wireframe. Its origin stays attached to the light as you change the camera angle. |
-| **Keep gizmo visible with UI hidden** | Keeps the selected gizmo visible after F10. Useful for checking placement from another angle. Clear it for a clean capture. |
+<div class="horizon-table" role="region" aria-label="Control table" tabindex="0">
+<table>
+<thead><tr><th scope="col">Control</th><th scope="col">How to use it</th></tr></thead>
+<tbody>
+<tr><td><strong>Move to camera</strong></td><td>Select a light, put the camera where you want the lamp and aim at the subject. Click once to copy the camera position and orientation. The local rotation offsets reset to zero. Move the camera away again to inspect the light.</td></tr>
+<tr><td><strong>XYZ</strong></td><td>Edit the light’s world position numerically. This is useful for matching a placement or moving the light along a single axis.</td></tr>
+<tr><td><strong>P / Y / R</strong></td><td>Adjust pitch, yaw and roll in degrees. Pitch tilts the spot, yaw turns it sideways and roll rotates it around its aim. Roll can be hard to see on a circular beam.</td></tr>
+<tr><td><strong>Gizmos → Move / Rotate / Both</strong></td><td>Drag a colored world axis to translate the selected light, a square to move in a plane, or a ring to rotate it. <strong>Both</strong> shows the translation and rotation handles together. Hold <strong>Alt</strong> while dragging for finer control. Move the camera away from a newly created light to see its handles.</td></tr>
+<tr><td><strong>Light shape</strong></td><td>Shows the spot cone or the omni’s radius as a wireframe. Its origin stays attached to the light as you change the camera angle.</td></tr>
+<tr><td><strong>Keep gizmo visible with UI hidden</strong></td><td>Keeps the selected gizmo visible after F10. Useful for checking placement from another angle. Clear it for a clean capture.</td></tr>
+</tbody>
+</table>
+</div>
 
 <a id="exposure"></a>
 ## Balance the scene with exposure
@@ -66,14 +113,19 @@ Uncheck **Disable auto exposure** to resume automatic metering. Click **Restore*
 <a id="settings"></a>
 ## Light settings at a glance
 
-| Setting | What to look for in the image |
-| --- | --- |
-| **Intensity** | Changes the output of the selected light. Use **Ctrl+click** on the numeric drag field to enter a precise value. Decimal values use a point. |
-| **RGB color** | Each channel ranges from 0 to 1. For a warmer white, keep red high and lower blue slightly. After editing the color, select a second spot or omni and click **Apply previous RGB**. The next color edit becomes the new remembered RGB. |
-| **Cone angle / Hotspot angle** | The cone sets the full outer opening of a spot. The hotspot defines its inner bright region. Keep the hotspot smaller than the cone. Compare on a wall to see the transition clearly. |
-| **Near range / Far range** | Set the working distance of a spot. If the beam points at the subject but the surface stays dark, check that the subject falls within range. |
-| **Radius** | Sets the reach of an omni. Put it close to a surface and toggle **Enabled** to judge its contribution. |
-| **Volume amount / Volume samples** | Adjust the volumetric contribution and sampling. A beam can be subtle in clear air even when its light is visible on the ground. **Directionality** and **Camera depth bias** give further control over the volume. |
+<div class="horizon-table" role="region" aria-label="Setting table" tabindex="0">
+<table>
+<thead><tr><th scope="col">Setting</th><th scope="col">What to look for in the image</th></tr></thead>
+<tbody>
+<tr><td><strong>Intensity</strong></td><td>Changes the output of the selected light. Use <strong>Ctrl+click</strong> on the numeric drag field to enter a precise value. Decimal values use a point.</td></tr>
+<tr><td><strong>RGB color</strong></td><td>Each channel ranges from 0 to 1. For a warmer white, keep red high and lower blue slightly. After editing the color, select a second spot or omni and click <strong>Apply previous RGB</strong>. The next color edit becomes the new remembered RGB.</td></tr>
+<tr><td><strong>Cone angle / Hotspot angle</strong></td><td>The cone sets the full outer opening of a spot. The hotspot defines its inner bright region. Keep the hotspot smaller than the cone. Compare on a wall to see the transition clearly.</td></tr>
+<tr><td><strong>Near range / Far range</strong></td><td>Set the working distance of a spot. If the beam points at the subject but the surface stays dark, check that the subject falls within range.</td></tr>
+<tr><td><strong>Radius</strong></td><td>Sets the reach of an omni. Put it close to a surface and toggle <strong>Enabled</strong> to judge its contribution.</td></tr>
+<tr><td><strong>Volume amount / Volume samples</strong></td><td>Adjust the volumetric contribution and sampling. A beam can be subtle in clear air even when its light is visible on the ground. <strong>Directionality</strong> and <strong>Camera depth bias</strong> give further control over the volume.</td></tr>
+</tbody>
+</table>
+</div>
 
 ### Advanced controls
 
@@ -89,10 +141,15 @@ Uncheck **Disable auto exposure** to resume automatic metering. Click **Restore*
 
 **Advanced spot → Shadow near plane** defaults to **1.350** for new spots. It controls the near clipping plane used for the shadow projection. It is **not** the camera-proximity fade. Keep these two settings distinct:
 
-| Location | Setting | Default for a new light |
-| --- | --- | --- |
-| Advanced | Near fade range | **0 / 0** for spots and omnis in 0.49 |
-| Advanced spot | Shadow near plane | **1.350** for spots |
+<div class="horizon-table" role="region" aria-label="Location table" tabindex="0">
+<table>
+<thead><tr><th scope="col">Location</th><th scope="col">Setting</th><th scope="col">Default for a new light</th></tr></thead>
+<tbody>
+<tr><td>Advanced</td><td>Near fade range</td><td><strong>0 / 0</strong> for spots and omnis in 0.49</td></tr>
+<tr><td>Advanced spot</td><td>Shadow near plane</td><td><strong>1.350</strong> for spots</td></tr>
+</tbody>
+</table>
+</div>
 
 The shadow near plane may need adjustment for very close light placements. Test it with Shadows enabled and inspect both self-shadowing and the projected silhouette.
 
@@ -109,13 +166,18 @@ Body and face editing are available **only while native photo mode is active**. 
 2. Select a joint in the tree or click its node on Aloy. **Find bone** filters the tree while keeping the ancestors visible. Drag the tree's right edge to widen it, or enable **Full-width bone tree**.
 3. Choose **Move**, **Rotate**, or **Both**. Both displays translation handles and rotation rings together. Hovering a rotation ring highlights it; hold **Alt** while dragging for finer control.
 
-| Handle or field | Effect |
-| --- | --- |
-| X / Y / Z arrows | Move along the selected bone's local axes. The arrows follow its orientation, rather than staying aligned with the map. |
-| XY / YZ / ZX squares | Move within the selected two-axis plane. A nearly edge-on handle may be hidden because it cannot be dragged reliably from that view. |
-| Colored rings | Rotate around the selected bone's local axes. Children follow the rotation. |
-| Position offset X / Y / Z (m) | Enter translation offsets for any bone. These stored values use the parent's coordinate system, not absolute map coordinates. |
-| Rotation offset (degrees) | Enter rotation offsets using the parent's axes. The numeric components therefore need not correspond one-to-one to the bone-local gizmo rings. |
+<div class="horizon-table" role="region" aria-label="Handle or field table" tabindex="0">
+<table>
+<thead><tr><th scope="col">Handle or field</th><th scope="col">Effect</th></tr></thead>
+<tbody>
+<tr><td>X / Y / Z arrows</td><td>Move along the selected bone&#x27;s local axes. The arrows follow its orientation, rather than staying aligned with the map.</td></tr>
+<tr><td>XY / YZ / ZX squares</td><td>Move within the selected two-axis plane. A nearly edge-on handle may be hidden because it cannot be dragged reliably from that view.</td></tr>
+<tr><td>Colored rings</td><td>Rotate around the selected bone&#x27;s local axes. Children follow the rotation.</td></tr>
+<tr><td>Position offset X / Y / Z (m)</td><td>Enter translation offsets for any bone. These stored values use the parent&#x27;s coordinate system, not absolute map coordinates.</td></tr>
+<tr><td>Rotation offset (degrees)</td><td>Enter rotation offsets using the parent&#x27;s axes. The numeric components therefore need not correspond one-to-one to the bone-local gizmo rings.</td></tr>
+</tbody>
+</table>
+</div>
 
 The tool converts gizmo movements into the stored offsets. During a translation drag, the chosen axes stay fixed until release; the next drag starts from the bone's current orientation. Select **rootBone** to move or rotate the entire pose. Root XYZ, rotation and reset were validated with animations active in both games in 0.51.
 
@@ -137,11 +199,16 @@ The 0.69 elbow/hand combination has passed automated tests; visual validation of
 <a id="bone-colors"></a>
 ### Bone colors and resets
 
-| Color | Meaning |
-| --- | --- |
-| White | No detected body edit on this bone. |
-| Green | The bone has an edit, or its local transform was changed by the loaded pose or IK. |
-| Yellow selection marker | The currently selected joint; separate from its edited/unchanged state. |
+<div class="horizon-table" role="region" aria-label="Color table" tabindex="0">
+<table>
+<thead><tr><th scope="col">Color</th><th scope="col">Meaning</th></tr></thead>
+<tbody>
+<tr><td>White</td><td>No detected body edit on this bone.</td></tr>
+<tr><td>Green</td><td>The bone has an edit, or its local transform was changed by the loaded pose or IK.</td></tr>
+<tr><td>Yellow selection marker</td><td>The currently selected joint; separate from its edited/unchanged state.</td></tr>
+</tbody>
+</table>
+</div>
 
 An IK hand movement can make the shoulder and elbow green even if their numeric rotation fields remain zero: the solver changed those joints to position the hand. A bone returns to white after resetting or manually restoring its values **provided no other active edit still changes it**.
 
@@ -162,13 +229,18 @@ Under **Native poses and playback**, choose a named pose and use the time slider
 
 Open **Poses → Face** and enable **Enable facial edits**. Open the sections you need; several can stay expanded together. The grouped controls operate the facial rig without requiring you to edit its 178 channels individually.
 
-| Collapsible section | Typical adjustments |
-| --- | --- |
-| Eyes | Gaze, eyelids, squint, eye widening and pupil controls. |
-| Brows | Brow shapes and expressions, with left/right controls where available. |
-| Mouth | Jaw and lip controls for opening the mouth and shaping expressions. |
-| Cheeks / Nose / Tongue | Additional expression details, grouped by facial region. |
-| Advanced channels | Individual native channels, with **Find channel** and per-channel Reset. |
+<div class="horizon-table" role="region" aria-label="Collapsible section table" tabindex="0">
+<table>
+<thead><tr><th scope="col">Collapsible section</th><th scope="col">Typical adjustments</th></tr></thead>
+<tbody>
+<tr><td>Eyes</td><td>Gaze, eyelids, squint, eye widening and pupil controls.</td></tr>
+<tr><td>Brows</td><td>Brow shapes and expressions, with left/right controls where available.</td></tr>
+<tr><td>Mouth</td><td>Jaw and lip controls for opening the mouth and shaping expressions.</td></tr>
+<tr><td>Cheeks / Nose / Tongue</td><td>Additional expression details, grouped by facial region.</td></tr>
+<tr><td>Advanced channels</td><td>Individual native channels, with <strong>Find channel</strong> and per-channel Reset.</td></tr>
+</tbody>
+</table>
+</div>
 
 Sliders range from **−1 to 2**. Start with small changes and hold **Alt** for fine adjustment. Values above 1 exaggerate a control; extreme values can produce unnatural shapes. Negative values on a directional grouped control activate its opposite channel when one exists. **Advanced channels** exposes raw negative channel values; a negative grouped value is not universally the mathematical opposite of its positive expression.
 
