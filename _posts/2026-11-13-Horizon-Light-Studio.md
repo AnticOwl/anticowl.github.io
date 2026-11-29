@@ -7,21 +7,21 @@ permalink: /horizon-light-studio/
 tags: Screenshooting
 ---
 
-Horizon Light Studio and Poses **0.51** lets you place spotlights and omnidirectional lights inside Horizon’s photo mode. You can light Aloy from one camera position, move back to frame the portrait, and leave the light exactly where you placed it. The same in-game panel works in both games. Switch between **Lights** and **Poses** to adjust lighting, body bones, facial controls and animation frames. This guide was updated on **25 November 2026** for the 0.51 prototype.
+Horizon Light Studio and Poses **0.69** lets you place spotlights and omnidirectional lights inside Horizon’s photo mode. You can light Aloy from one camera position, move back to frame the portrait, and leave the light exactly where you placed it. The same in-game panel works in both games. Switch between **Lights** and **Poses** to adjust lighting, body bones, facial controls and animation frames. This guide was updated on **29 November 2026** for the 0.69 prototype.
 
 | Supported Windows game | Game build |
 | --- | --- |
 | Horizon Zero Dawn Remastered | 1.5.89.0 |
 | Horizon Forbidden West Complete Edition | 1.5.80.0 |
 
-[Set up the tool](#setup) · [Light your first portrait](#portrait) · [Position a light](#position) · [Control exposure](#exposure) · [Light settings](#settings) · [Body and face](#poses) · [Save and load](#save-poses) · [Finish or troubleshoot](#finish)
+[Set up the tool](#setup) · [Light your first portrait](#portrait) · [Position a light](#position) · [Control exposure](#exposure) · [Light settings](#settings) · [Body and face](#poses) · [Bone colors](#bone-colors) · [Facial controls](#face) · [Save and load](#save-poses) · [Finish or troubleshoot](#finish)
 
 <a id="setup"></a>
 ## Set up the tool
 
-**Download the tool [HERE](https://anticowl.github.io/files/HorizonLightStudio.0.51.zip)**
+**Download the tool [HERE](https://anticowl.github.io/files/Horizon_LightStudio_and_Poses_0.69.zip)**
 
-1. Extract the **Horizon Light Studio and Poses 0.51** archive to a folder of your choice. Keep `HorizonLightStudio.exe`, `HorizonLightOverlay.dll` and `HorizonLightsRuntime.dll` together.
+1. Extract the **Horizon Light Studio and Poses 0.69** archive to a folder of your choice. Keep `HorizonLightStudio.exe`, `HorizonLightOverlay.dll` and `HorizonLightsRuntime.dll` together.
 2. Launch the game, load a save and enter its native photo mode. If you already loaded an earlier version of Light Studio, restart the game once before loading the new version.
 3. Run `HorizonLightStudio.exe` and return to the game window. The panel header identifies the game and tool version. **F10** shows or hides the panel.
 4. Look for **Ready** at the bottom. If the panel is waiting for a camera update, give the game focus and move the photo-mode camera slightly.
@@ -50,7 +50,7 @@ Use the dropdown beside **+ Spot** or **+ Omni** to select an existing light of 
 | **Move to camera** | Select a light, put the camera where you want the lamp and aim at the subject. Click once to copy the camera position and orientation. The local rotation offsets reset to zero. Move the camera away again to inspect the light. |
 | **XYZ** | Edit the light’s world position numerically. This is useful for matching a placement or moving the light along a single axis. |
 | **P / Y / R** | Adjust pitch, yaw and roll in degrees. Pitch tilts the spot, yaw turns it sideways and roll rotates it around its aim. Roll can be hard to see on a circular beam. |
-| **Gizmos → Move / Rotate** | Drag a colored axis to translate the selected light or a ring to rotate it. Hold **Alt** while dragging for finer control. Move the camera away from a newly created light to see its handles. |
+| **Gizmos → Move / Rotate / Both** | Drag a colored world axis to translate the selected light, a square to move in a plane, or a ring to rotate it. **Both** shows the translation and rotation handles together. Hold **Alt** while dragging for finer control. Move the camera away from a newly created light to see its handles. |
 | **Light shape** | Shows the spot cone or the omni’s radius as a wireframe. Its origin stays attached to the light as you change the camera angle. |
 | **Keep gizmo visible with UI hidden** | Keeps the selected gizmo visible after F10. Useful for checking placement from another angle. Clear it for a clean capture. |
 
@@ -101,17 +101,51 @@ From **0.48**, tool-created lights include dynamic objects such as Aloy in their
 <a id="poses"></a>
 ## Pose the body and face
 
-Enter native photo mode before using **Poses** so the tool can acquire Aloy’s rig. Keep the game focused while editing.
+Body and face editing are available **only while native photo mode is active**. Outside it, the panel displays **only available when in photo mode**. Keep the game focused while editing.
 
-### Body bones, root position and rotation
+### Select and manipulate a bone
 
-1. Open **Poses → Body** and enable **Enable pose edits**. Turn on **Bones and gizmo** to see the skeleton.
-2. Select a joint in the bone tree or click its node on Aloy. Use **Find bone** to narrow the tree. Expand its arrows to reach child joints.
-3. Drag a colored rotation ring, or edit **Rotation offset (degrees)**. The X / Y / Z values use the bone’s parent-local axes. Child bones follow their parent. Hold **Alt** for fine adjustment.
-4. Select **rootBone** to access **Position offset X / Y / Z (m)** and move the whole pose. These are offsets in the character’s local coordinate system, not absolute map coordinates. With rootBone selected, use **Rotation offset (degrees)** to rotate the whole pose (pitch / yaw / roll, P/Y/R), or drag its rotation rings.
-5. **Reset selected** clears the selected bone’s edits; selecting rootBone and resetting clears both its XYZ position offset and its rotation offsets, while preserving edits on other bones. **Reset all** in the body panel clears the body edits and any loaded body snapshot.
+1. Open **Poses → Body**, enable **Enable pose edits**, and turn on **Bones and gizmo**.
+2. Select a joint in the tree or click its node on Aloy. **Find bone** filters the tree while keeping the ancestors visible. Drag the tree's right edge to widen it, or enable **Full-width bone tree**.
+3. Choose **Move**, **Rotate**, or **Both**. Both displays translation handles and rotation rings together. Hovering a rotation ring highlights it; hold **Alt** while dragging for finer control.
 
-**Validated in 0.51 in both HFW and HZDR:** root XYZ movement, P/Y/R rotation and reset work with animations active. You can reposition and orient Aloy while retaining the animation and the edits on individual bones.
+| Handle or field | Effect |
+| --- | --- |
+| X / Y / Z arrows | Move along the selected bone's local axes. The arrows follow its orientation, rather than staying aligned with the map. |
+| XY / YZ / ZX squares | Move within the selected two-axis plane. A nearly edge-on handle may be hidden because it cannot be dragged reliably from that view. |
+| Colored rings | Rotate around the selected bone's local axes. Children follow the rotation. |
+| Position offset X / Y / Z (m) | Enter translation offsets for any bone. These stored values use the parent's coordinate system, not absolute map coordinates. |
+| Rotation offset (degrees) | Enter rotation offsets using the parent's axes. The numeric components therefore need not correspond one-to-one to the bone-local gizmo rings. |
+
+The tool converts gizmo movements into the stored offsets. During a translation drag, the chosen axes stay fixed until release; the next drag starts from the bone's current orientation. Select **rootBone** to move or rotate the entire pose. Root XYZ, rotation and reset were validated with animations active in both games in 0.51.
+
+**Keep gizmo visible with UI hidden** lets you manipulate bones after hiding the panel with **F10**. Camera keyboard/mouse controls remain available outside a gizmo drag, including Otis's **Insert** toggle. Clear this option before capturing a clean image. Projection uses the final camera FOV, including the gameplay FOV adjustment, and the viewport aspect ratio.
+
+### Hands, feet and IK
+
+Moving a **wrist or foot in XYZ** uses inverse kinematics (IK): the arm or leg bends to reach the target while preserving segment lengths. Targets beyond reach are clamped. Moving an **elbow or knee in XYZ** turns the upper segment to reposition that joint without stretching it. This can rotate the upper arm or thigh; it is different from rotating the elbow or knee in place.
+
+To bring an already positioned forearm toward the body:
+
+1. Select the wrist and position the hand with XYZ or the Move gizmo.
+2. Select the elbow (`L_Arm_sjnt_1` or `R_Arm_sjnt_1`).
+3. Use a rotation ring to bend the forearm inward. In **0.69**, manual elbow rotation is applied after hand IK, so it does not require resetting the hand's XYZ edits. The hand follows the forearm and is allowed to leave the previous IK endpoint.
+4. **Reset selected** on the elbow removes its manual edits while retaining the wrist's XYZ values.
+
+The 0.69 elbow/hand combination has passed automated tests; visual validation of this new behavior in both games is still pending. It is not a fixed-hand IK lock: freely bending the elbow while keeping the shoulder, segment lengths and hand endpoint all fixed would overconstrain the arm.
+
+<a id="bone-colors"></a>
+### Bone colors and resets
+
+| Color | Meaning |
+| --- | --- |
+| White | No detected body edit on this bone. |
+| Green | The bone has an edit, or its local transform was changed by the loaded pose or IK. |
+| Yellow selection marker | The currently selected joint; separate from its edited/unchanged state. |
+
+An IK hand movement can make the shoulder and elbow green even if their numeric rotation fields remain zero: the solver changed those joints to position the hand. A bone returns to white after resetting or manually restoring its values **provided no other active edit still changes it**.
+
+**Reset selected** clears the selected bone's translation and rotation offsets. On rootBone it clears root movement and rotation while retaining other bones' edits. **Reset all** in Body clears body edits and any loaded body snapshot. Use **Reset face** separately for facial controls. Save your pose before leaving photo mode if you want to reuse it.
 
 In **HZDR**, use **Bypass Look At requirement** if body editing does not update with the native camera’s Toggle Look At disabled or unavailable. This control bypasses the body-update requirement without moving the camera. HFW does not need this checkbox.
 
@@ -123,9 +157,26 @@ Under **Native poses and playback**, choose a named pose and use the time slider
 
 **Weapon limitation:** entering photo mode with the relevant weapon already held gives the most reliable results. Starting without a weapon and selecting a combat clip can still produce incorrect weapon attachment, bow-string tension or arrow placement. This remains unfinished in both games; do not assume that a visible weapon is correctly attached throughout every animation.
 
+<a id="face"></a>
 ### Facial controls
 
-Open **Poses → Face**, enable **Enable facial edits**, then choose a category. The grouped controls let you adjust the face without editing each of the 178 underlying channels individually: for example, look left/right or up/down, close either eyelid, and open the jaw in **Mouth**. Changes apply live. Use the available individual resets or **Reset face** to release facial edits. Body and face edits are independent.
+Open **Poses → Face** and enable **Enable facial edits**. Open the sections you need; several can stay expanded together. The grouped controls operate the facial rig without requiring you to edit its 178 channels individually.
+
+| Collapsible section | Typical adjustments |
+| --- | --- |
+| Eyes | Gaze, eyelids, squint, eye widening and pupil controls. |
+| Brows | Brow shapes and expressions, with left/right controls where available. |
+| Mouth | Jaw and lip controls for opening the mouth and shaping expressions. |
+| Cheeks / Nose / Tongue | Additional expression details, grouped by facial region. |
+| Advanced channels | Individual native channels, with **Find channel** and per-channel Reset. |
+
+Sliders range from **−1 to 2**. Start with small changes and hold **Alt** for fine adjustment. Values above 1 exaggerate a control; extreme values can produce unnatural shapes. Negative values on a directional grouped control activate its opposite channel when one exists. **Advanced channels** exposes raw negative channel values; a negative grouped value is not universally the mathematical opposite of its positive expression.
+
+**Left and right refer to Aloy's sides**, not the sides of the screen. Paired controls offer side-specific adjustments. In **Eyes**, **Link eyes** is enabled by default: leave it on for coordinated changes, or turn it off to expose separate left/right controls, for example to close one eyelid. In other paired categories, combined and side-specific controls are available.
+
+**Head rotation** in Face edits `C_Head_sjnt_0` with pitch/yaw/roll rotation offsets. Enable **Enable body pose edits** in that section to apply it. It uses the same head edit as the Body tab. **Reset head** clears head rotation only; **Reset face** clears facial channel overrides and does not reset the head's body rotation.
+
+Each facial **Reset** releases the affected channel overrides back to the game's current expression; it does not necessarily create a neutral face. **Reset face** releases all facial channel edits. If evaluation pauses, the panel retains the values and shows **Edits retained; waiting for game update**. Return focus to the game to resume updates.
 
 Leaving native photo mode automatically resets pose-editor overrides, including body, face and animation playback. It does not clear your placed lights or restore exposure. Save a pose before leaving if you want to reuse it.
 
