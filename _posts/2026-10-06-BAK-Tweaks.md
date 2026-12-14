@@ -16,6 +16,8 @@ The idea is simple: give you useful controls and let you experiment. There are n
 
 ## Installation
 
+> **Compatibility:** BAK Tweaks is **not compatible with BmSDK or the Knightfall mod**. Don't use them in the same game session as BAK Tweaks.
+
 1. Start **Batman: Arkham Knight** and load into gameplay.
 2. Inject `BAKTweaks.dll`, with the `BAKInjector.exe` that comes with it or your preferred DLL injector.
 3. Press **F10** to show or hide the interface.
@@ -302,6 +304,7 @@ Settings are saved automatically to `BAKTweaks.ini`.
 ## Notes
 
 * BAK Tweaks changes game systems at runtime and is meant for screenshots and cinematic captures, not regular play.
+* It is **not compatible with BmSDK or the Knightfall mod**.
 * It is made for the **Steam** version of the game. Some features, such as keeping Catwoman's whip on the skeleton while posing, check the game version and stay off on other builds.
 * Some environment effects depend on the current map, game state or loaded assets, so their result varies between locations.
 * If something behaves oddly, `BAKTweaks.log` next to the DLL usually says why.
