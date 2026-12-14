@@ -12,14 +12,14 @@ tags:   Screenshooting
 
 The idea is simple: give you useful controls and let you experiment. There are no fixed recipes and no single "correct" setup. Different locations, characters and materials react very differently, so the fun is in trying things.
 
-[Download BAKTweaks.dll](https://anticowl.github.io/files/BAKTweaks.dll)
+[Download BAK Tweaks v6.19](https://anticowl.github.io/files/BAKTweaks_v6.19.zip) (`BAKTweaks.dll` + `BAKInjector.exe`), or [only the DLL](https://anticowl.github.io/files/BAKTweaks.dll).
 
 ## Installation
 
 > **Compatibility:** BAK Tweaks is **not compatible with BmSDK**. Don't use them in the same game session.
 
 1. Start **Batman: Arkham Knight** and load into gameplay.
-2. Inject `BAKTweaks.dll`, with the `BAKInjector.exe` that comes with it or your preferred DLL injector.
+2. Extract the ZIP and run `BAKInjector.exe` with `BAKTweaks.dll` beside it, or inject `BAKTweaks.dll` with your preferred DLL injector.
 3. Press **F10** to show or hide the interface.
 
 Inject once per game session.
