@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "BAK Tweaks"
-date:   2026-10-06 21:30:00 +0200
+date:   2026-12-14 08:30:00 +0200
 image:  BAKTWEAK_POST.jpg
 tags:   Screenshooting
 ---
