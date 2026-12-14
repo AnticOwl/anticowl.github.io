@@ -308,3 +308,7 @@ Settings are saved automatically to `BAKTweaks.ini`.
 * If something behaves oddly, `BAKTweaks.log` next to the DLL usually says why.
 
 Most importantly: **experiment**. BAK Tweaks is meant to provide tools, not recipes.
+
+## Credits
+
+Thanks to **Frans Bouma** for his help.
