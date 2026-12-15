@@ -6,7 +6,7 @@ image:  BAKTWEAK_POST.jpg
 tags:   Screenshooting
 ---
 
-**This guide covers BAK Tweaks v6.19** for **Batman: Arkham Knight** (Steam).
+**This guide covers BAK Tweaks v6.20** for **Batman: Arkham Knight** (Steam).
 
 **BAK Tweaks** is an in-game tool for virtual photography, cinematic captures and experimentation. It brings character posing, animation, facial expressions, the cape, weather, lightning, detail levels, runtime lights and the game's developer console together in one compact interface.
 
@@ -14,13 +14,15 @@ The idea is simple: give you useful controls and let you experiment. There are n
 
 ## Installation
 
-[Download BAK Tweaks v6.19](https://anticowl.github.io/files/BAKTweaks_v6.19.zip)
+[Download BAK Tweaks v6.20](https://anticowl.github.io/files/BAKTweaks_v6.20.zip)
 
 1. Start **Batman: Arkham Knight** and load into gameplay.
 2. Extract the ZIP and run `BAKInjector.exe` with `BAKTweaks.dll` beside it, or inject `BAKTweaks.dll` with your preferred DLL injector.
 3. Press **F10** to show or hide the interface.
 
 Inject once per game session. BAK Tweaks is not compatible with BmSDK.
+
+The interface also works while the **Otis camera** is active.
 
 BAK Tweaks writes a few files next to the DLL:
 
@@ -37,8 +39,10 @@ BAK Tweaks can be used without keeping the interface open.
 | **F9** | Show / hide the bone gizmos in the viewport |
 | **F6** | Trigger a **Small Lightning** salvo |
 | **F7** | Trigger a **Vertical / Big Lightning** salvo |
+| *(not set)* | **Back to game animation** |
+| *(not set)* | **Look at camera** on / off |
 
-Every shortcut can be changed in **Settings**.
+Every shortcut can be changed in **Settings**, including key combos such as **Ctrl + F9**.
 
 ## The interface
 
@@ -58,8 +62,21 @@ Hiding the interface with **F10** also hides the skeleton and the light gizmos, 
 * **Refresh skeleton**: reloads the rig if the character changed.
 * **Move character**: change the character's world position (**Character XYZ**) and rotation (pitch / yaw / roll). **Reset position** and **Reset rotation** put them back where they were before you changed them.
 * **Freeze character meshes**: holds the character and everything attached to them (cape, whip, props) in their current pose. This is the starting point for posing: freeze, then edit the bones.
+* **Back to game animation**: unfreezes the character and hands them back to the game. It stops the animation preview and turns **Freeze**, **Apply bone pose** and **Look at camera** off. Unlike **Disable all**, it keeps your bone edits, pins and lights: turn **Apply bone pose** back on to get the pose back.
 
-Tip: Ctrl+click any slider to type an exact value.
+### Look at camera
+
+**Look at camera** turns the character's head, neck and eyes toward the camera, also while frozen or posed, and with a free camera.
+
+* **Head and neck** and **Eyes** choose what turns. With the eyes alone, they stop at their limit when the camera is far to the side; the status line says so.
+* **Head turn limit** and **Eye turn limit** set how far they can turn. The head limit is measured from the direction the head had when you switched Look at camera on; **Recenter** takes that direction again.
+* **Neck share** is how much of the turn the neck does.
+* **Follow speed** is how fast the head catches up with the camera (0 = instantly).
+* **Eyes left / right** and **Eyes up / down** fine-tune the eye aim if they look slightly past the camera.
+
+Look at camera turns on **Apply bone pose**. It pauses while an animation preview plays.
+
+Tips: Ctrl+click any slider to type an exact value. Right-click any slider to reset it.
 
 ## Bones
 
@@ -134,9 +151,13 @@ The **Animation** tab previews any full animation (**AnimSequence**) the current
 
 * Search the list by name and select an animation.
 * **Play full animation** plays it; **Pause / Resume** and **Stop preview** control playback.
+* **Speed** plays the animation slower or faster (0.02x to 2x), also while it plays. Right-click it to go back to 1x.
 * Drag the **Timeline** to scrub to an exact frame.
+* **Back to game animation** stops the preview and unfreezes the character (see **Character**).
 
-A good posing workflow: find an animation close to what you want, scrub to the right frame, turn on **Freeze character meshes**, then refine the pose in **Bones**.
+Scrubbing jumps the animation, so hair, breasts and cloth can jiggle oddly. To pick a frame with the physics settled, play the animation slowly and press **Pause** on the frame you want.
+
+A good posing workflow: find an animation close to what you want, play it slowly and pause on the right frame (or scrub to it), turn on **Freeze character meshes**, then refine the pose in **Bones**.
 
 ## Face
 
@@ -294,7 +315,7 @@ In the game console, **Up / Down** moves through the suggestions and **Tab** com
 
 ## Settings
 
-* **Shortcuts**: click **Change**, then press any keyboard key. BAK Tweaks warns you if two actions use the same key.
+* **Shortcuts**: click **Change**, then press a key, or hold **Ctrl**, **Shift** or **Alt** and press a key for a combo (**Ctrl + F9**). A plain key still works while a modifier is held, unless a combo uses that key with that modifier. **Clear** removes an optional shortcut. BAK Tweaks warns you if two actions use the same shortcut.
 * **Render resolution follows the window size** (windowed mode only): when the game window is resized, also by an external tool, the game renders at the window's new size and aspect ratio instead of snapping back. Useful for hotsampling. The window can be larger than the screen, and the resolution in the game's own options doesn't change.
 
 Settings are saved automatically to `BAKTweaks.ini`.
