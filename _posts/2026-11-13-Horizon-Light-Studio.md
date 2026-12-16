@@ -91,7 +91,7 @@ This guide was updated on **16 December 2026** for the 0.76 prototype.
 
 **Pose:** [Choose a character](#characters) · [Pose a group](#group) · [Body](#poses) · [Hands and feet](#ik) · [Bone colors and resets](#bone-colors) · [Animations](#animations) · [Face](#face) · [Save and load](#save-poses)
 
-**Help:** [Finish or troubleshoot](#finish)
+**Help:** [Finish or troubleshoot](#finish) · [Credits](#credits)
 
 <a id="setup"></a>
 ## Set up the tool
@@ -458,4 +458,9 @@ If the saved-pose list is empty, check the folder path displayed in the panel an
 - **Directional light says Not active:** check the game build against the table above, and remove the HFW Directional Light ReShade addon if you use it.
 - **I want to compare two setups:** duplicate the light, give each copy a descriptive name and enable one at a time. There is no undo for a single slider.
 
-Thanks to Horacelin for the banner shot!
+<a id="credits"></a>
+## Credits
+
+A very big thank you to **Frans Bouma** for his huge help with this tool. He worked on the sun and moon controls, the sharper shadows, posing for every character in Forbidden West, and the new interface.
+
+Thanks to **Horacelin** for the banner shot!
