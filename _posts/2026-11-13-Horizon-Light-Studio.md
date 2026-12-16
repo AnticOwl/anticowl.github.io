@@ -7,16 +7,21 @@ permalink: /horizon-light-studio/
 tags: Screenshooting
 ---
 
-Horizon Light Studio and Poses **0.76** adds a lighting and posing studio to both Horizon games. Place spotlights and omnidirectional lights, move back to frame the portrait, and leave each light exactly where you put it. Pose the body and face, and set the exposure. In Forbidden West you can also pose any character, inside or outside photo mode, and control the sun and moon.
+Horizon Light Studio and Poses **0.77** adds a lighting and posing studio to both Horizon games. Place spotlights and omnidirectional lights, move back to frame the portrait, and leave each light exactly where you put it. Pose the body and face, set the exposure and control the sun and moon. In Forbidden West you can also pose any character, inside or outside photo mode.
 
-This guide was updated on **16 December 2026** for the 0.76 prototype.
+This guide was updated on **16 December 2026** for the 0.77 prototype.
 
-### New since 0.69
+### New in 0.77
+
+- **Zero Dawn Remastered catches up:** the **Directional light** tab now works there too. Turn the sun and moon, change their color and make their shadows sharper. See [Sun and moon](#sun).
+- **Hero lights and texture detail** are now in the **Misc** tab of both games. See [Hero lights and textures](#misc).
+
+### New in 0.75 and 0.76
 
 - **Pose any character** in Forbidden West, not only Aloy, and up to 16 at once. Their weapons move with them. See [Choose a character](#characters) and [Pose a group](#group).
 - **Pose outside photo mode** in Forbidden West, and freeze the characters around you.
-- **Directional light** tab for the sun and moon, with sharper and longer shadows. Forbidden West only.
-- **Misc** tab with exposure for both games, plus hero lights and texture detail for Forbidden West.
+- **Directional light** tab for the sun and moon, with sharper and longer shadows.
+- **Misc** tab with exposure, hero lights and texture detail.
 - **Simpler panel:** one list for all lights, move and rotate handles shown together, and a bone tree that starts fully open.
 - **Better posing:** after you move a hand or foot, its rings turn it the way they show. You can also reset a bone together with everything below it.
 - **Changed:** **F10** now hides the gizmos and bones together with the panel, so there is nothing to switch off before a screenshot.
@@ -77,13 +82,13 @@ This guide was updated on **16 December 2026** for the 0.76 prototype.
 <tr><td>Lights</td><td>Photo mode</td><td>Photo mode</td></tr>
 <tr><td>Exposure</td><td>Photo mode</td><td>Photo mode</td></tr>
 <tr><td>Poses and face</td><td>Aloy, in photo mode</td><td>Any character, inside and outside photo mode</td></tr>
-<tr><td>Sun and moon</td><td>No</td><td>Inside and outside photo mode</td></tr>
-<tr><td>Hero lights and texture detail</td><td>No</td><td>Inside and outside photo mode</td></tr>
+<tr><td>Sun and moon</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode</td></tr>
+<tr><td>Hero lights and texture detail</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode</td></tr>
 </tbody>
 </table>
 </div>
 
-**Prototype note:** the new version has been tested mainly in Forbidden West. The new interface has not been confirmed in Zero Dawn Remastered yet.
+**Prototype note:** this tool is still in development. The sun, moon, shadow, hero light and texture options have been tested in both games.
 
 **Start:** [Set up the tool](#setup) · [Controls](#controls)
 
@@ -96,15 +101,15 @@ This guide was updated on **16 December 2026** for the 0.76 prototype.
 <a id="setup"></a>
 ## Set up the tool
 
-**Download the tool [HERE](https://anticowl.github.io/files/Horizon_LightStudio_and_Poses_0.76.zip)**
+**Download the tool [HERE](https://anticowl.github.io/files/Horizon_LightStudio_and_Poses_0.77.zip)**
 
-1. Extract the **Horizon Light Studio and Poses 0.76** archive to a folder of your choice. Keep `HorizonLightStudio.exe`, `HorizonLightOverlay.dll` and `HorizonLightsRuntime.dll` together. If you have saved poses, copy your old **poses** folder into it.
+1. Extract the **Horizon Light Studio and Poses 0.77** archive to a folder of your choice. Keep `HorizonLightStudio.exe`, `HorizonLightOverlay.dll` and `HorizonLightsRuntime.dll` together. If you have saved poses, copy your old **poses** folder into it.
 2. Start the game and load a save. If an earlier version of Light Studio is already loaded, restart the game first.
-3. Enter photo mode. In Forbidden West you can skip this step if you only want to pose or change the sun and moon.
+3. Enter photo mode. You can skip this step if you only want to change the sun and moon, or to pose in Forbidden West.
 4. Run `HorizonLightStudio.exe` and return to the game window. The panel appears. Its header shows the game and the tool version.
 5. To use lights, open the **Lights** tab and look for **Ready** at the bottom. If the panel is waiting for a camera update, give the game focus and move the photo-mode camera slightly.
 
-If you use the HFW Directional Light ReShade addon, remove it first. The **Directional light** tab replaces it, and neither that tab nor the Forbidden West options in **Misc** work while the addon is loaded.
+If you use the HFW Directional Light ReShade addon in Forbidden West, remove it first. The **Directional light** tab replaces it, and neither that tab nor the hero light and texture options in **Misc** work while the addon is loaded.
 
 <a id="controls"></a>
 ### Controls
@@ -209,9 +214,9 @@ The shadow near plane may need adjustment for very close light placements. Test 
 Lights you create also cast shadows of moving characters such as Aloy. If a shadow still disappears when the camera is far away, check the distance and size thresholds in **Advanced shadows**.
 
 <a id="sun"></a>
-## Control the sun and moon (Forbidden West)
+## Control the sun and moon
 
-The **Directional light** tab changes the game's own sun and moon. It works inside and outside photo mode and is not shown in Zero Dawn Remastered.
+The **Directional light** tab changes the game's own sun and moon. It works in both games, inside and outside photo mode.
 
 ### Change the light
 
@@ -239,13 +244,13 @@ The **Directional light** tab changes the game's own sun and moon. It works insi
 These settings apply to both the sun and moon:
 
 - **High resolution shadow maps** doubles the shadow resolution. It uses a few hundred MB of extra video memory.
-- **Sharp shadow distance** keeps shadows sharp further from the camera, from 1x to 4x. With high resolution shadow maps on, 2x keeps the game's sharpness at twice the distance. Higher values reach further but look less sharp.
+- **Sharp shadow distance** keeps shadows sharp further from the camera, from 1x to 4x. With high resolution shadow maps on, 2x keeps the game's sharpness at twice the distance. Higher values reach further but look less sharp. It does not apply to a light whose **Shadows** are set to **Override**.
 - **Far shadow detail** gives distant objects, such as tree canopies, a detailed shadow. It can cost performance in dense areas.
 
 **Switch all overrides off** gives every light and shadow setting on this tab back to the game. These settings are not saved, and they stay active when you leave photo mode.
 
 <a id="misc"></a>
-## Hero lights and textures (Forbidden West)
+## Hero lights and textures
 
 The **Misc** tab has two more options below the exposure:
 
