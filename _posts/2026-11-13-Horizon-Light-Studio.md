@@ -7,24 +7,38 @@ permalink: /horizon-light-studio/
 tags: Screenshooting
 ---
 
-Horizon Light Studio and Poses **0.77** adds a lighting and posing studio to both Horizon games. Place spotlights and omnidirectional lights, move back to frame the portrait, and leave each light exactly where you put it. Pose the body and face, set the exposure and control the sun and moon. In Forbidden West you can also pose any character, inside or outside photo mode.
+Horizon Light Studio and Poses **0.80** adds a lighting and posing studio to both Horizon games. Place spotlights and omnidirectional lights and leave each one exactly where you put it. Pose anyone in the scene, body and face, inside or outside photo mode. Change the sun and moon, the weather, the sky and fog, and the look of the final picture. It's free.
 
-This guide was updated on **16 December 2026** for the 0.77 prototype.
+This guide was updated on **20 December 2026** for version 0.80.
 
-### New in 0.77
+### New in 0.80
 
-- **Zero Dawn Remastered catches up:** the **Directional light** tab now works there too. Turn the sun and moon, change their color and make their shadows sharper. See [Sun and moon](#sun).
-- **Hero lights and texture detail** are now in the **Misc** tab of both games. See [Hero lights and textures](#misc).
+This is the biggest update so far. Zero Dawn Remastered now has nearly everything Forbidden West has, and Forbidden West gets new tabs and new face and head tools.
 
-### New in 0.75 and 0.76
+**Both games**
 
-- **Pose any character** in Forbidden West, not only Aloy, and up to 16 at once. Their weapons move with them. See [Choose a character](#characters) and [Pose a group](#group).
-- **Pose outside photo mode** in Forbidden West, and freeze the characters around you.
-- **Directional light** tab for the sun and moon, with sharper and longer shadows.
-- **Misc** tab with exposure, hero lights and texture detail.
-- **Simpler panel:** one list for all lights, move and rotate handles shown together, and a bone tree that starts fully open.
-- **Better posing:** after you move a hand or foot, its rings turn it the way they show. You can also reset a bone together with everything below it.
-- **Changed:** **F10** now hides the gizmos and bones together with the panel, so there is nothing to switch off before a screenshot.
+- **Post process** tab: bloom, lens ghosts and flares, depth of field, exposure, white balance, color grading and balance, vignette, film grain, light shafts, radial and motion blur, and ambient occlusion. In Forbidden West also **Tone** and **Sharpness**. See [Post process](#post).
+- **Atmospherics** tab: the sky, sunlight, haze and fog, the aurora, the clouds, and how bright glowing things such as fire and machines are. See [Atmosphere and clouds](#atmos).
+- **Weather** tab: choose any weather of the game and keep it, then change the rain or snow, temperature, wetness, wind and the clouds. See [Weather](#weather).
+- **Presets** for these three tabs, so you can save a look and load it again later.
+- **Indirect lighting** on the **Directional light** tab: the light from the sky and the light the surroundings bounce back.
+- **Text size** now scales the whole panel, including popups and tooltips.
+
+**Zero Dawn Remastered**
+
+- **Pose anyone**, not only Aloy, inside and outside photo mode, up to 16 at once. See [Choose a character](#characters).
+- **Freeze everybody** outside photo mode, and posing while a camera tool has paused the game.
+- Weapons and things in people's hands follow the pose, and cloth falls into place.
+- Faces, native poses and combat animations work on everybody.
+- The spine, neck and fingers bend instead of stretching.
+
+**Forbidden West**
+
+- **Clothes, hair and muscles** can be posed, and they stand still on a posed character. See [Clothes, hair and muscles](#layers).
+- **Head swap**, **skin tone** and the **cinematic head**, the detailed face the game normally keeps for cutscenes. See [Head, skin tone and cinematic head](#head).
+- **Neutral face** button, and face controls that go from −2 to 2.
+- **Better IK** for machines and animals: legs, wings, necks and tails bend instead of stretching.
+- A bone can be moved in photo mode without rotating it first.
 
 <style>
 .horizon-table {
@@ -80,34 +94,40 @@ This guide was updated on **16 December 2026** for the 0.77 prototype.
 <thead><tr><th scope="col">Feature</th><th scope="col">Zero Dawn Remastered</th><th scope="col">Forbidden West</th></tr></thead>
 <tbody>
 <tr><td>Lights</td><td>Photo mode</td><td>Photo mode</td></tr>
-<tr><td>Exposure</td><td>Photo mode</td><td>Photo mode</td></tr>
-<tr><td>Poses and face</td><td>Aloy, in photo mode</td><td>Any character, inside and outside photo mode</td></tr>
-<tr><td>Sun and moon</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode</td></tr>
+<tr><td>Manual exposure (EV)</td><td>Photo mode, <strong>Misc</strong> tab</td><td>Use <strong>Auto exposure</strong> on the Post process tab</td></tr>
+<tr><td>Poses and face</td><td>Any character, inside and outside photo mode</td><td>Any character, inside and outside photo mode</td></tr>
+<tr><td>Clothes, hair and muscles</td><td>No</td><td>Yes</td></tr>
+<tr><td>Head swap, skin tone, cinematic head</td><td>No</td><td>Yes</td></tr>
+<tr><td>Sun, moon and indirect lighting</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode</td></tr>
+<tr><td>Atmospherics and weather</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode</td></tr>
+<tr><td>Post process</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode, plus Tone and Sharpness</td></tr>
 <tr><td>Hero lights and texture detail</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode</td></tr>
 </tbody>
 </table>
 </div>
 
-**Prototype note:** this tool is still in development. The sun, moon, shadow, hero light and texture options have been tested in both games.
-
 **Start:** [Set up the tool](#setup) · [Controls](#controls)
 
-**Light:** [Your first portrait](#portrait) · [Position a light](#position) · [Exposure](#exposure) · [Light settings](#settings) · [Sun and moon](#sun) · [Hero lights and textures](#misc)
+**Light:** [Your first portrait](#portrait) · [Position a light](#position) · [Exposure](#exposure) · [Light settings](#settings) · [Sun and moon](#sun)
 
-**Pose:** [Choose a character](#characters) · [Pose a group](#group) · [Body](#poses) · [Hands and feet](#ik) · [Bone colors and resets](#bone-colors) · [Animations](#animations) · [Face](#face) · [Save and load](#save-poses)
+**Look:** [Atmosphere and clouds](#atmos) · [Weather](#weather) · [Post process](#post) · [Presets](#presets) · [Misc](#misc)
+
+**Pose:** [Choose a character](#characters) · [Pose a group](#group) · [Body](#poses) · [Hands and feet](#ik) · [Machines and animals](#machines) · [Clothes, hair and muscles](#layers) · [Bone colors and resets](#bone-colors) · [Animations](#animations) · [Face](#face) · [Head and skin](#head) · [Save and load](#save-poses)
 
 **Help:** [Finish or troubleshoot](#finish) · [Credits](#credits)
 
 <a id="setup"></a>
 ## Set up the tool
 
-**Download the tool [HERE](https://anticowl.github.io/files/Horizon_LightStudio_and_Poses_0.77.zip)**
+**Download the tool [HERE](https://anticowl.github.io/files/Horizon_LightStudio_and_Poses_0.80.zip)**
 
-1. Extract the **Horizon Light Studio and Poses 0.77** archive to a folder of your choice. Keep `HorizonLightStudio.exe`, `HorizonLightOverlay.dll` and `HorizonLightsRuntime.dll` together. If you have saved poses, copy your old **poses** folder into it.
+1. Extract the **Horizon Light Studio and Poses 0.80** archive to a folder of your choice. Keep `HorizonLightStudio.exe`, `HorizonLightOverlay.dll` and `HorizonLightsRuntime.dll` together. If you have saved poses, copy your old **poses** folder into it.
 2. Start the game and load a save. If an earlier version of Light Studio is already loaded, restart the game first.
-3. Enter photo mode. You can skip this step if you only want to change the sun and moon, or to pose in Forbidden West.
-4. Run `HorizonLightStudio.exe` and return to the game window. The panel appears. Its header shows the game and the tool version.
+3. Enter photo mode. You only need it for lights and for the manual exposure in Zero Dawn Remastered. Posing, the sun and moon, the weather, the atmosphere and the post process work outside photo mode too.
+4. Run `HorizonLightStudio.exe` and return to the game window. The panel appears. Its header shows the game, the tool version and the build number.
 5. To use lights, open the **Lights** tab and look for **Ready** at the bottom. If the panel is waiting for a camera update, give the game focus and move the photo-mode camera slightly.
+
+The panel has seven tabs: **Lights**, **Poses**, **Directional light**, **Atmospherics**, **Weather**, **Post process** and **Misc**. Sections start closed: open the ones you need.
 
 If you use the HFW Directional Light ReShade addon in Forbidden West, remove it first. The **Directional light** tab replaces it, and neither that tab nor the hero light and texture options in **Misc** work while the addon is loaded.
 
@@ -123,11 +143,12 @@ If you use the HFW Directional Light ReShade addon in Forbidden West, remove it 
 <tr><td><strong>Ctrl</strong> + click</td><td>Lets you type an exact number in a field.</td></tr>
 <tr><td><strong>Esc</strong></td><td>Cancels <strong>Pick in scene</strong>.</td></tr>
 <tr><td><strong>Insert</strong></td><td>Always reaches external camera tools.</td></tr>
+<tr><td><strong>Double click</strong> a slider</td><td>On the Atmospherics, Weather and Post process tabs: goes back to the value from before you ticked <strong>Override</strong>.</td></tr>
 </tbody>
 </table>
 </div>
 
-Drag the title bar to move the panel and its borders to resize it. Open **Interface** to set **Text size** from 100% to 200%. Hover over a **(?)** for a short explanation of that control.
+Drag the title bar to move the panel and its borders to resize it. Open **Interface** to set **Text size** from 100% to 200%. It scales everything, including popups and tooltips. Hover over a **(?)** for a short explanation of that control.
 
 The game's own photo-mode camera is enough. If you use Frans Bouma’s camera tools, you can keep using them to frame the shot. While the panel is open, it receives the mouse; hide it with **F10** to move the camera again.
 
@@ -162,11 +183,13 @@ Use the list beside **+ Spot** and **+ Omni** to select an existing light. It co
 <a id="exposure"></a>
 ## Balance the scene with exposure
 
-Open the **Misc** tab. The **EV** slider changes exposure across the whole image while you are in photo mode. Its range is **−32 to +32 EV**, including values below the native photo-mode limit of −4. Hold **Alt** while dragging for small adjustments.
+**In Zero Dawn Remastered**, open the **Misc** tab. The **EV** slider changes exposure across the whole image while you are in photo mode. Its range is **−32 to +32 EV**, including values below the native photo-mode limit of −4. Hold **Alt** while dragging for small adjustments.
 
 For a dark background with a lit subject, compose the shot and enable **Disable auto exposure**. Lower **EV** until the background looks right, then return to **Lights** and adjust the key light’s **Intensity** to expose the face. This order makes it easier to see which adjustment affects the background and which affects the subject.
 
 Uncheck **Disable auto exposure** to resume automatic metering. Click **Restore** to release the manual EV override as well. Your placed lights stay available while you compare the exposures.
+
+**In Forbidden West**, use **Auto exposure** on the [Post process](#post) tab. It sets how the game turns the measured light into an exposure, how fast it adapts and which part of the picture it measures. It also works in Zero Dawn Remastered, and outside photo mode.
 
 <a id="settings"></a>
 ## Light settings at a glance
@@ -216,7 +239,7 @@ Lights you create also cast shadows of moving characters such as Aloy. If a shad
 <a id="sun"></a>
 ## Control the sun and moon
 
-The **Directional light** tab changes the game's own sun and moon. It works in both games, inside and outside photo mode.
+The **Directional light** tab changes the game's own sun and moon, and the other directional lights the game creates in some places. It works in both games, inside and outside photo mode.
 
 ### Change the light
 
@@ -247,31 +270,127 @@ These settings apply to both the sun and moon:
 - **Sharp shadow distance** keeps shadows sharp further from the camera, from 1x to 4x. With high resolution shadow maps on, 2x keeps the game's sharpness at twice the distance. Higher values reach further but look less sharp. It does not apply to a light whose **Shadows** are set to **Override**.
 - **Far shadow detail** gives distant objects, such as tree canopies, a detailed shadow. It can cost performance in dense areas.
 
+### Indirect lighting
+
+**Indirect lighting** changes the light that comes from the sky and the light the surroundings bounce back onto your subject. Lower it for deeper shadows and more contrast, raise it to open up the shadows without adding a lamp. Like the other groups, tick **Override** to start from the game's current values.
+
 **Switch all overrides off** gives every light and shadow setting on this tab back to the game. These settings are not saved, and they stay active when you leave photo mode.
 
-<a id="misc"></a>
-## Hero lights and textures
+<a id="atmos"></a>
+## Atmosphere and clouds
 
-The **Misc** tab has two more options below the exposure:
+The **Atmospherics** tab changes the sky, the air and the clouds, inside and outside photo mode. Open a section and tick **Override** to change it. It starts from the game's current values, so nothing jumps, and unticking gives the values back to the game.
+
+<div class="horizon-table" role="region" aria-label="Atmospherics table" tabindex="0">
+<table>
+<thead><tr><th scope="col">Section</th><th scope="col">What it changes</th></tr></thead>
+<tbody>
+<tr><td><strong>Atmosphere</strong></td><td>The sky, the sunlight and the glow around the sun, haze and fog, and in Forbidden West the water. The fog is made of fog that follows the terrain and global fog, which share their color and lighting. Lower the <strong>Attenuation</strong> for denser fog.</td></tr>
+<tr><td><strong>Aurora</strong></td><td>Inside Atmosphere. The world of Forbidden West has none, so raise the <strong>Intensity</strong> to see one. You can change its colors and how it moves.</td></tr>
+<tr><td><strong>Clouds</strong></td><td>Brightness, saturation and how light is scattered in each type of cloud. What you see depends on which types are in the sky at that moment.</td></tr>
+<tr><td><strong>Global render variables</strong></td><td>How bright fire, machines, holograms, lamps and other glowing things are. In Zero Dawn Remastered they have the game's own names. Each one only affects what uses it, so most do nothing in a given place.</td></tr>
+</tbody>
+</table>
+</div>
+
+**For a moody portrait:** override **Atmosphere**, lower the fog **Attenuation** a little, and lower the sun's glow. Then light the face with your own spot so it stands out from the haze.
+
+**Switch all overrides off** gives everything on this tab back to the game. Indirect lighting is on the [Directional light](#sun) tab.
+
+<a id="weather"></a>
+## Weather
+
+The **Weather** tab changes the weather, inside and outside photo mode.
+
+1. Under **Weather**, choose one of the game's weathers from the list, or go through them with **Previous** and **Next**. Hover over one to see its precipitation, wind and temperatures.
+2. The chosen weather stays wherever you go, until you choose **The game's weather** again. **Keep this weather** stops the game from changing to another one.
+3. To fine-tune it, open a section and tick **Override**.
+
+<div class="horizon-table" role="region" aria-label="Weather table" tabindex="0">
+<table>
+<thead><tr><th scope="col">Section</th><th scope="col">What it changes</th></tr></thead>
+<tbody>
+<tr><td><strong>Precipitation</strong></td><td>How much rain or snow falls. Below about 0.1 degrees it falls as snow.</td></tr>
+<tr><td><strong>Temperature</strong></td><td>The temperature of the scene.</td></tr>
+<tr><td><strong>Wetness</strong></td><td>How wet surfaces look. Above 1, pools appear.</td></tr>
+<tr><td><strong>Wind</strong></td><td>The strength of the wind.</td></tr>
+<tr><td><strong>Amount and height of the clouds</strong></td><td>How many clouds there are, between which heights, of which type, and how often their pattern repeats. The same for the high, thin clouds. A few weathers use clouds from a picture; these settings do nothing for those.</td></tr>
+<tr><td><strong>Shape of the clouds</strong></td><td>Density, speed, softness and how far the clouds lean over.</td></tr>
+</tbody>
+</table>
+</div>
+
+**Set rain and snow before you open photo mode.** Falling rain and snow only change while the game runs. The weather names in Forbidden West were made up for the tool, because the game has none. In Zero Dawn Remastered they are numbered, and the list tells you whether one is dry or wet once you have seen it.
+
+If a camera tool also changes the temperature or wetness, the two compete: use one of them.
+
+<a id="post"></a>
+## Post process
+
+The **Post process** tab changes the effects the game puts on the final picture. Every effect has its own **Override** checkbox, which starts from the game's current values. Unticking gives that effect back to the game. It works inside and outside photo mode, and stays when you leave it.
+
+<div class="horizon-table" role="region" aria-label="Post process table" tabindex="0">
+<table>
+<thead><tr><th scope="col">Effect</th><th scope="col">What it changes</th></tr></thead>
+<tbody>
+<tr><td><strong>Ambient occlusion</strong></td><td>The soft shadows in corners and creases: intensity, radius and how much it comes from one direction.</td></tr>
+<tr><td><strong>Auto exposure</strong></td><td>How the game turns the measured light into an exposure, how fast it adapts, and which part of the picture it measures.</td></tr>
+<tr><td><strong>Auto white balance</strong></td><td>Strength, maximum correction and target color.</td></tr>
+<tr><td><strong>Color grading</strong></td><td>The strength of the game's color grading and of the photo mode filters, the color of smoke and other transparent effects, and the depth bias of reflections.</td></tr>
+<tr><td><strong>Color balance</strong></td><td>Colder or warmer, greener or more magenta, without changing the brightness.</td></tr>
+<tr><td><strong>Tone</strong> (Forbidden West)</td><td>Black point, highlight boost, highlight roll-off and gamma. A higher black point with some highlight boost gives more contrast.</td></tr>
+<tr><td><strong>Sharpness</strong> (Forbidden West)</td><td>The sharpening of the final picture. It replaces the sharpness from the graphics settings while it's overridden, without changing that setting.</td></tr>
+<tr><td><strong>Bloom</strong></td><td>Strength, where it starts (<strong>Threshold</strong>, lower gives more bloom) and where it's at full strength (<strong>White point</strong>). Bloom must be on in the game's graphics settings.</td></tr>
+<tr><td><strong>Lens ghosts</strong></td><td>The soft and sharp colored reflections of bright lights. They exist in the game but are switched off; the override switches them on. Each ghost has its own color and scale. Needs bloom.</td></tr>
+<tr><td><strong>Lens flares</strong></td><td>Strength and tint of the flares in view, and in Forbidden West their saturation. It does not create flares.</td></tr>
+<tr><td><strong>Light shafts</strong></td><td>Intensity, color and shape of the light shafts the game draws, their blend color and direction, and a switch to turn them on or off.</td></tr>
+<tr><td><strong>Depth of field</strong></td><td>The four distances between which the picture goes from blurred to sharp and back, the amount of blur near and far, and the quality. It replaces the depth of field of the photo mode.</td></tr>
+<tr><td><strong>Chromatic aberration</strong></td><td>On or off. The game has no strength for it.</td></tr>
+<tr><td><strong>Vignette</strong></td><td>Strength, inner and outer radius, and color.</td></tr>
+<tr><td><strong>Film grain</strong></td><td>Size and strength of the grain.</td></tr>
+<tr><td><strong>Radial blur</strong></td><td>Strength, radius and center. It's part of the game's motion blur, so that must be on.</td></tr>
+<tr><td><strong>Motion blur</strong></td><td>Strength inside an inner radius and outside an outer radius, and the center. Motion blur must be on in the graphics settings.</td></tr>
+</tbody>
+</table>
+</div>
+
+Tick **Show the original picture** to switch everything off for a moment and compare. **Reset all** removes every override on the tab.
+
+**Tip:** the depth of field here gives you full control over where the picture is sharp. For a portrait with a soft background, put the sharp range around the face and raise the far blur.
+
+<a id="presets"></a>
+## Save a look as a preset
+
+The **Atmospherics**, **Weather** and **Post process** tabs each have a **Presets** section. Save a look under a name, and load it again later, also in another session.
+
+- **Atmospherics** and **Weather** presets store all values on the tab as they are when you save, including the ones you didn't change. So you can save what the game shows at that moment and change it later. Loading one overrides everything on the tab; the values no longer follow the time of day and the weather until you switch the overrides off.
+- A **Post process** preset stores only the effects you overrode. Loading it gives the other effects back to the game.
+
+Presets are kept beside the tool, in the folders **atmospherics**, **weather** and **postprocess**, with a separate folder for each game. When you move to a new version, copy these folders along with **poses**. Settings that aren't in a preset are lost when the game closes.
+
+<a id="misc"></a>
+## Misc: hero lights, textures and Aloy
+
+The **Misc** tab has these options:
 
 - **Hero lights on:** the game keeps spot lights around Aloy that move with her. Untick this to remove them, so that only the sun, the scene and your own lights shape her face.
 - **More detailed textures further away:** uses the sharpest textures on distant ground and rocks. It can cause shimmering when the camera moves, so compare it on and off for your shot.
+- **Skin tone** (Forbidden West): changes Aloy's skin without posing her. She keeps it during the game until you reset it or close the game.
+- **Cinematic head** (Forbidden West): always shows Aloy's most detailed face, which the game normally only uses in cutscenes.
 
-Both work outside photo mode too, stay active when you leave it and are not saved. **Switch all overrides off** does not change them.
+In Zero Dawn Remastered the manual [exposure](#exposure) is here too. These options work outside photo mode, stay active when you leave it and are not saved. **Switch all overrides off** on the Directional light tab does not change them.
 
 <a id="characters"></a>
 ## Choose a character to pose
 
-**In Zero Dawn Remastered**, you can pose Aloy, and only while photo mode is active. Outside it, the panel displays **only available when in photo mode**. You can skip to [Pose the body and face](#poses).
-
-**In Forbidden West**, you can pose any character, inside or outside photo mode. Nobody is selected at first, so you also pick Aloy yourself:
+You can pose any character in both games, inside or outside photo mode. Nobody is selected at first, so you also pick Aloy yourself:
 
 1. Open **Poses** and click **Pick in scene**.
 2. Move the mouse over a character. Its skeleton lights up and its name appears beside the cursor. Click to start posing it, or press **Esc** to cancel. If the game has no name for someone, you see **Unnamed character**.
-3. The character freezes. Its animation, movement and facial expressions stop until you release it.
+3. The character freezes. Its animation, movement and facial expressions stop until you release it. In Forbidden West its clothes, hair and the loose parts of its weapons stand still too.
 4. Pick more characters in the same way, up to **16**. Use the list to switch between the ones you are posing. Characters with the same name get a number, such as **Rebel Soldier (2)**.
 
-The weapons a character carries move along with the pose, also in photo mode. Picking works on other things with bones too, such as machines, animals, doors and weapons.
+The weapons and other things a character holds move along with the pose, also in photo mode, and in Zero Dawn Remastered cloth falls into place after you pose someone. Picking works on other things with bones too, such as machines, animals, doors and weapons.
 
 <div class="horizon-table" role="region" aria-label="Character control table" tabindex="0">
 <table>
@@ -279,12 +398,14 @@ The weapons a character carries move along with the pose, also in photo mode. Pi
 <tbody>
 <tr><td><strong>Release</strong></td><td>Stops posing the selected character. The game takes over again.</td></tr>
 <tr><td><strong>Release All</strong></td><td>Does the same for every posed character, after asking for confirmation. Poses you have not saved are lost.</td></tr>
-<tr><td><strong>Freeze everybody</strong></td><td>Outside photo mode, also stops the characters you are not posing, including Aloy.</td></tr>
+<tr><td><strong>Freeze everybody</strong></td><td>Outside photo mode, also stops the characters you are not posing, including Aloy. Frozen people stay where they are, however far the game wants to move them.</td></tr>
 </tbody>
 </table>
 </div>
 
 **Inside or outside photo mode?** A pose you start **outside** photo mode stays when you enter or leave it, until you release the character. A pose you start **inside** photo mode is released when you leave.
+
+**With a camera tool:** posing outside photo mode also works while a camera tool, such as Frans Bouma's, has paused the game.
 
 <a id="group"></a>
 ### Walkthrough: pose a group
@@ -293,7 +414,7 @@ The weapons a character carries move along with the pose, also in photo mode. Pi
 2. **Pick the first character** with **Pick in scene**. Choose a starting point under **Native poses and playback**, or keep the pose they were frozen in.
 3. **Place them.** Select **rootBone** and drag the arrows to move the character, or the rings to turn them.
 4. **Refine the pose.** Adjust the head, arms and hands, then open the **Face** tab for the expression and the direction of the eyes.
-5. **Repeat** for the others, and for Aloy if she is in the shot. Use the list to go back to someone you already posed.
+5. **Repeat** for the others, and for Aloy if she is in the shot. In Forbidden West, give someone another head or skin tone if the scene needs it. Use the list to go back to someone you already posed.
 6. **Save the poses you want to keep** with **Save / Load pose**. The tool does not save the scene as a whole.
 7. **Enter photo mode** to frame and light the group. The poses stay because you started them outside photo mode.
 8. **When you are done**, click **Release All** and untick **Freeze everybody**.
@@ -301,7 +422,7 @@ The weapons a character carries move along with the pose, also in photo mode. Pi
 <a id="poses"></a>
 ## Pose the body and face
 
-In Forbidden West, [choose a character](#characters) first. Keep the game focused while editing. Your edits are applied on top of the current pose or animation.
+[Choose a character](#characters) first. Keep the game focused while editing. Your edits are applied on top of the current pose or animation.
 
 ### Select and manipulate a bone
 
@@ -327,6 +448,8 @@ Children follow their parent. Select **rootBone** to move or rotate the entire p
 
 The bones and gizmo are visible only while the panel is. Press **F10** to hide everything and move the camera, then press it again to continue. In Forbidden West they follow the FOV setting of the game.
 
+**Keep bone lengths:** moving a bone of the spine, neck or a finger bends the body towards it instead of stretching it. Untick it to move a bone away from the body on purpose.
+
 <a id="ik"></a>
 ### Hands, feet and IK
 
@@ -340,6 +463,28 @@ To bend the forearm of a hand you already placed:
 2. Select the elbow (`L_Arm_sjnt_1` or `R_Arm_sjnt_1`).
 3. Use a rotation ring to bend the forearm inward. You do not need to reset the hand first. The hand follows the forearm, so it leaves the spot where you placed it.
 4. **Reset current bone** on the elbow removes its manual edits while retaining the wrist's XYZ values.
+
+<a id="machines"></a>
+### Machines and animals
+
+Nearly all bones of machines and animals use IK. Moving a bone bends the part it belongs to: a leg, wing, neck, spine or tail. A neck stops at the chest, so the body stays where it is. Bones that hang on such a part, like a jaw, ear, horn or plate, move with it.
+
+The first bones after the hips, such as the start of a rear leg or the tail, have nothing above them that can bend: they swing around the hips at the same distance. Untick **Keep bone lengths** to move these away from the body. The help of **Position** tells you what the selected bone does.
+
+<a id="layers"></a>
+### Clothes, hair and muscles (Forbidden West)
+
+The list above **Bones and gizmo** chooses which bones you see and edit:
+
+- **Body:** the bones the animations use (82 for people).
+- **Clothes and hair:** the bones of capes, skirts, straps, bags, ropes and hair. On machines and other things this is **Loose parts**.
+- **Muscles and helpers:** the bones the game uses to shape muscles and joints. On machines this is **Helpers**.
+
+Each group keeps its own edits, which stay active when you switch to another group. A group with edits is green in the list. **Pose the body first:** when you move it, the other groups follow and your edits are added on top.
+
+Clothes and hair have no hierarchy. The lines only show which bones belong to the same piece; moving one doesn't move the others. People of the same tribe share one skeleton with the clothes and hair of all of them, so many of these bones do nothing on a given character: use **Find bone**, or click a joint on the character.
+
+While you edit, the clothes follow the body and stand still again about 1.5 seconds after your last change. Aloy's own hair and braids have no bones, so they can't be posed, but they stand still while she's posed. These edits are not saved with a pose.
 
 <a id="bone-colors"></a>
 ### Bone colors and resets
@@ -373,7 +518,7 @@ Save your pose before you release the character or leave photo mode if you want 
 
 <div class="horizon-table" role="region" aria-label="Zero Dawn controls table" tabindex="0">
 <table>
-<thead><tr><th scope="col">Zero Dawn Remastered only</th><th scope="col">What it does</th></tr></thead>
+<thead><tr><th scope="col">Zero Dawn Remastered, Aloy only</th><th scope="col">What it does</th></tr></thead>
 <tbody>
 <tr><td><strong>Bypass Look At requirement</strong></td><td>Keeps the body updating while photo mode is paused. Leave it on if your edits do not show.</td></tr>
 <tr><td><strong>Bow follows left hand</strong></td><td>Moves the bow with the left hand.</td></tr>
@@ -391,7 +536,7 @@ Under **Native poses and playback**, choose a named pose and use the time slider
 
 **For Aloy with a weapon:** draw the weapon you want *before* you enter photo mode. If you enter without one and then choose a combat animation, the weapon, bowstring or arrow can be out of place. This is still unfinished in both games.
 
-**Other characters in Forbidden West:** both lists also work for other people. They use Aloy’s animations, adjusted to the length of the character’s bones. Weapons are switched only for Aloy, in photo mode. Animals and machines do not have these lists, but you can pose their bones by hand.
+**Other characters:** in both games, both lists also work for other people. They use Aloy’s animations, adjusted to the length of the character’s bones. Weapons are switched only for Aloy, in photo mode. Animals and machines do not have these lists, but you can pose their bones by hand.
 
 <a id="face"></a>
 ### Facial controls
@@ -411,20 +556,31 @@ Open **Poses → Face**. Open the sections you need; several can stay expanded t
 </table>
 </div>
 
-Sliders range from **−1 to 2**. Start with small changes and hold **Alt** for fine adjustment. Values above 1 exaggerate the expression and can look unnatural. On many sliders, a negative value gives the opposite movement, such as looking the other way.
+Sliders range from **−2 to 2** in Forbidden West and from **−1 to 1** in Zero Dawn Remastered. Start with small changes and hold **Alt** for fine adjustment. The game itself uses 0 to 1: values beyond that exaggerate the expression and can look unnatural. On many sliders, a negative value gives the opposite movement, such as looking the other way.
 
 **Left and right refer to the character's sides**, not the sides of the screen. Paired controls offer side-specific adjustments. In **Eyes**, **Link eyes** is enabled by default: leave it on for coordinated changes, or turn it off to expose separate left/right controls, for example to close one eyelid. In other paired categories, combined and side-specific controls are available.
 
 **Head rotation** turns the head, the same as selecting the head bone in the **Body** tab. **Reset head** clears only that rotation.
 
-A **Reset** gives that part of the face back to the game's current expression, which is not always neutral. If you see **Edits retained; waiting for game update**, your edits are safe; click the game window to continue.
+A **Reset** gives that part of the face back to the game's current expression, which is not always neutral. For a clean start, click **Neutral face**: it sets every control to 0, and from then on **Reset** on a single control sets it to 0 too. **Reset face** gives the character its own expression back. If you see **Edits retained; waiting for game update**, your edits are safe; click the game window to continue.
 
-In Zero Dawn Remastered, leaving photo mode resets the body, face and animation playback. In Forbidden West, it releases only the characters you started posing in photo mode. Your placed lights and exposure stay as they are in both games. Save a pose before leaving if you want to reuse it.
+<a id="head"></a>
+### Head, skin tone and cinematic head (Forbidden West)
+
+These are on the **Face** tab, for the selected character:
+
+- **Head** gives the character the head of somebody else nearby. The list is split into female and male, and each head is named after the characters who have it. Facial edits are kept. Hair and headgear can belong to the body, so they don't always change along.
+- **Skin tone** changes the skin of the face and body together. Face paint and tattoos stay. **Reset** gives the character its own tone back.
+- **Cinematic head** shows the most detailed version of the face, which the game normally keeps for cutscenes. Other characters then also show their body, hair and clothes in full detail.
+
+Releasing the character gives it its own head and skin tone back. None of these are saved with a pose. For Aloy, skin tone and the cinematic head are also on the [Misc](#misc) tab, where they work without posing her.
+
+Leaving photo mode releases only the characters you started posing in photo mode. In Zero Dawn Remastered it also resets Aloy's body, face and animation playback if you posed her there. Your placed lights and exposure stay as they are in both games. Save a pose before leaving if you want to reuse it.
 
 <a id="save-poses"></a>
 ## Save and load a pose
 
-1. In **Poses**, open **Save / Load pose**. In Forbidden West, choose a character first; the pose is saved from and loaded onto the selected character.
+1. In **Poses**, open **Save / Load pose**. Choose a character first; the pose is saved from and loaded onto the selected character.
 2. Enter a **Pose name**, then click **Save pose**. Confirm **Replace** only when you intend to overwrite an existing file.
 3. To reuse it, click **Refresh files**, select the saved pose and click **Load pose**.
 
@@ -438,34 +594,43 @@ Horizon Light Studio and Poses/
   poses/
     HFW/
     HZDR/
+  atmospherics/
+  weather/
+  postprocess/
 ```
 
-The folders are created automatically when a valid pose is saved. The tool folder must be writable. When moving to a new release folder, copy your **poses** folder too. Pose names can contain any language, including Chinese. They cannot contain characters that Windows does not allow in file names, such as `/`, `\`, `:` or `*`.
+The folders are created automatically when a valid pose is saved. The tool folder must be writable. When moving to a new release folder, copy your **poses**, **atmospherics**, **weather** and **postprocess** folders too. Pose names can contain any language, including Chinese. They cannot contain characters that Windows does not allow in file names, such as `/`, `\`, `:` or `*`.
 
-A pose file stores the body, the face and the **rootBone** offset. Loading gives you a still pose at the character’s current place, which you can edit further. It does not store lights, camera, outfit, weapons or the animation it came from. Poses cannot be shared between the two games.
+A pose file stores the body, the face and the **rootBone** offset. Loading gives you a still pose at the character’s current place, which you can edit further. It does not store edits of clothes, hair and muscles, the head or skin tone, lights, camera, outfit, weapons or the animation it came from. Poses cannot be shared between the two games.
 
 In Forbidden West you can load a pose onto another person. The tool adjusts it to their build and skips facial controls they do not have. A pose of an animal or machine fits only the same kind of skeleton.
 
-If the saved-pose list is empty, check the folder path displayed in the panel and click **Refresh files**. If the panel asks you to wait for the live body pose, click the game window and wait until the **Body** tab shows **Live** before saving again. In Zero Dawn Remastered, photo mode must be active.
+If the saved-pose list is empty, check the folder path displayed in the panel and click **Refresh files**. If the panel asks you to wait for the live body pose, click the game window and wait until the **Body** tab shows **Live** before saving again.
 
 <a id="finish"></a>
 ## Finish a scene or troubleshoot a shot
 
 - **Remove one light:** select it by name and click **Delete**. To remove every Light Studio light and its gizmo, click **Clear all lights**. Click **Restore** in **Misc** to return exposure control to the game.
 - **Return the sun and moon to the game:** click **Switch all overrides off** in **Directional light**.
-- **The weapon of a character stays behind:** this was fixed in 0.76. Check the version in the panel header, and restart the game if it shows an older one.
+- **The panel shows an older version:** an earlier version was still loaded. Restart the game and run the new launcher.
+- **Return the weather, sky and picture to the game:** click **Switch all overrides off** on the Atmospherics and Weather tabs, and **Reset all** on the Post process tab.
+- **Rain or snow doesn't change in photo mode:** it only changes while the game runs. Set it before you open photo mode.
+- **Bloom, lens ghosts or motion blur do nothing:** switch the effect on in the game's graphics settings first.
 - **A character is called Unnamed character:** the game has no name for them. You can pose them as usual.
 - **The light controls are grey:** enter native photo mode, focus the game window and wait for **Ready**. Check the game build against the table above.
 - **I lost a spot:** select its name, aim the camera at a nearby surface and click **Move to camera**. Back away to inspect the cone, or toggle **Enabled** to compare the surface lighting.
 - **The wireframe or bones appear in my screenshot:** press **F10** to hide the panel. The gizmos and bones disappear with it.
 - **A character will not move anymore:** you are still posing it. Select it in **Poses** and click **Release**, or use **Release All**. If nobody is moving, untick **Freeze everybody**.
-- **I cannot select Aloy in Forbidden West:** click **Pick in scene** and click her. She is no longer selected automatically.
-- **Directional light says Not active:** check the game build against the table above, and remove the HFW Directional Light ReShade addon if you use it.
+- **I cannot select Aloy:** click **Pick in scene** and click her. She is not selected automatically.
+- **Editing a cape or strap does nothing:** that bone may belong to an outfit the character doesn't wear. Click a joint on the character itself instead of picking from the list.
+- **A tab says Not active:** check the game build against the table above, and remove the HFW Directional Light ReShade addon if you use it.
 - **I want to compare two setups:** duplicate the light, give each copy a descriptive name and enable one at a time. There is no undo for a single slider.
 
 <a id="credits"></a>
 ## Credits
 
-A very big thank you to **Frans Bouma** for his huge help with this tool. He worked on the sun and moon controls, the sharper shadows, posing for every character in Forbidden West, and the new interface.
+A very big thank you to **Frans Bouma** for his huge help with this tool, and for all the additions and fixes. He worked on the sun and moon controls, the sharper shadows, posing for every character in Forbidden West and the new interface. In 0.80 he added the post process, atmospherics and weather tabs in Forbidden West, the presets, the head swap, skin tone and cinematic head, the clothes, hair and muscles, the better IK, and many fixes.
+
+Thanks to **Spectral Lens** for testing, for the help and for the video.
 
 Thanks to **Horacelin** for the banner shot!
