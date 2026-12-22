@@ -15,6 +15,10 @@ This guide was updated on **22 December 2026** for version 0.81.
 
 - **Animations tab** (both games): all of Aloy's full body animations instead of only the attacks, bow and aim, about 3000 in Forbidden West. Pick a category such as climbing, jumping or combat, or search by name. See [Animations](#animations).
 - **Weapons follow the animation** (Forbidden West): an animation that needs a weapon puts it in Aloy's hands, inside and outside photo mode. It comes off her back at the same moment as in the game, the bow and slingshot string follows her hand, and the weapon has its real size.
+- **Photo mode expressions on anyone** (Forbidden West): the 40 expressions of the photo mode as sliders, for every character with a face, inside and outside photo mode. See [Facial controls](#face).
+- **Save your own expressions** (both games): save a face as an expression with its own slider, and use it on anybody.
+- **Opacity** for the bones and gizmo, so you can see the character through them.
+- **Native poses** are now a plain list of still poses.
 
 ### New in 0.80
 
@@ -372,7 +376,7 @@ The **Atmospherics**, **Weather** and **Post process** tabs each have a **Preset
 - **Atmospherics** and **Weather** presets store all values on the tab as they are when you save, including the ones you didn't change. So you can save what the game shows at that moment and change it later. Loading one overrides everything on the tab; the values no longer follow the time of day and the weather until you switch the overrides off.
 - A **Post process** preset stores only the effects you overrode. Loading it gives the other effects back to the game.
 
-Presets are kept beside the tool, in the folders **atmospherics**, **weather** and **postprocess**, with a separate folder for each game. When you move to a new version, copy these folders along with **poses**. Settings that aren't in a preset are lost when the game closes.
+Presets are kept beside the tool, in the folders **atmospherics**, **weather** and **postprocess**, with a separate folder for each game. When you move to a new version, copy these folders along with **poses** and **expressions**. Settings that aren't in a preset are lost when the game closes.
 
 <a id="misc"></a>
 ## Misc: hero lights, textures and Aloy
@@ -417,7 +421,7 @@ The weapons and other things a character holds move along with the pose, also in
 ### Walkthrough: pose a group
 
 1. **Stop the scene.** Outside photo mode, find your characters and tick **Freeze everybody** so that nobody walks away.
-2. **Pick the first character** with **Pick in scene**. Choose a starting point under **Native poses and playback**, or keep the pose they were frozen in.
+2. **Pick the first character** with **Pick in scene**. Choose a starting point under **Native poses**, or keep the pose they were frozen in.
 3. **Place them.** Select **rootBone** and drag the arrows to move the character, or the rings to turn them.
 4. **Refine the pose.** Adjust the head, arms and hands, then open the **Face** tab for the expression and the direction of the eyes.
 5. **Repeat** for the others, and for Aloy if she is in the shot. In Forbidden West, give someone another head or skin tone if the scene needs it. Use the list to go back to someone you already posed.
@@ -453,6 +457,8 @@ The weapons and other things a character holds move along with the pose, also in
 Children follow their parent. Select **rootBone** to move or rotate the entire pose.
 
 The bones and gizmo are visible only while the panel is. Press **F10** to hide everything and move the camera, then press it again to continue. In Forbidden West they follow the FOV setting of the game.
+
+**Opacity:** the slider next to **Bones and gizmo** makes the bones and the gizmo see-through, so you can judge the pose underneath them. The tool remembers it.
 
 **Keep bone lengths:** moving a bone of the spine, neck or a finger bends the body towards it instead of stretching it. Untick it to move a bone away from the body on purpose.
 
@@ -534,9 +540,9 @@ Save your pose before you release the character or leave photo mode if you want 
 </div>
 
 <a id="animations"></a>
-### Native poses and animation playback
+### Native poses and animations
 
-Under **Native poses and playback**, choose a named pose and use the time slider to select a frame. **Play**, **Reset time**, speed and **Ping-pong** control playback. Native pose names use a fixed English list in both games, independently of the game’s language.
+Under **Native poses**, choose one of the game's photo mode poses. They are still poses. Native pose names use a fixed English list in both games, independently of the game’s language.
 
 Aloy's animations are on their own tab: open **Poses → Animations**. It lists all her full body animations, about 3000 in Forbidden West.
 
@@ -555,7 +561,20 @@ Bone offsets from the Body tab stay applied over the animation. **Use game pose*
 <a id="face"></a>
 ### Facial controls
 
-Open **Poses → Face**. Open the sections you need; several can stay expanded together. Each slider moves a group of facial muscles together, so you rarely need the individual channels.
+Open **Poses → Face**. At the top are **Reset face**, **Neutral face** and the head rotation. Below them are two tabs, **Expressions** and **Base channels**, which work together.
+
+**Reset face** clears all facial edits, so the face has its own expression again. **Neutral face** sets everything to 0, and from then on **Reset** on a single control sets it to 0 too, until you click **Reset face**. **Head rotation** turns the head, the same as selecting the head bone in the **Body** tab; **Reset head** clears only that rotation.
+
+#### Expressions
+
+- **Photo mode** (Forbidden West): a slider for each of the 40 expressions of the photo mode, such as Focused, Amused, Wonder or Determined. They work for everybody with a face, inside and outside photo mode. At 1 the face has exactly that expression; below 1 part of its own expression stays. Several sliders can be used at the same time.
+- **Saved:** your own expressions. Click **Save expression** to save the face as it is now, with all its channels, as an expression with a slider of its own. Your edits are replaced by that slider at 1, so the face looks the same. Saved expressions work for everybody with a face, in both games.
+
+Saved expressions are `.hlexpr` files in `expressions/HFW` or `expressions/HZDR` beside the tool. Every file in the folder gets a slider: delete a file to remove its expression. Keep the **expressions** folder when you update.
+
+#### Base channels
+
+The single controls, grouped by part of the face. Each slider moves a group of facial muscles together, so you rarely need the individual channels.
 
 <div class="horizon-table" role="region" aria-label="Collapsible section table" tabindex="0">
 <table>
@@ -570,13 +589,13 @@ Open **Poses → Face**. Open the sections you need; several can stay expanded t
 </table>
 </div>
 
+The controls show what the face has, with the expressions included. What you change here stays on top of the expressions: more than they give is added to them, less becomes a part of what they give and follows their sliders.
+
 Sliders range from **−2 to 2** in Forbidden West and from **−1 to 1** in Zero Dawn Remastered. Start with small changes and hold **Alt** for fine adjustment. The game itself uses 0 to 1: values beyond that exaggerate the expression and can look unnatural. On many sliders, a negative value gives the opposite movement, such as looking the other way.
 
-**Left and right refer to the character's sides**, not the sides of the screen. Paired controls offer side-specific adjustments. In **Eyes**, **Link eyes** is enabled by default: leave it on for coordinated changes, or turn it off to expose separate left/right controls, for example to close one eyelid. In other paired categories, combined and side-specific controls are available.
+**Left and right refer to the character's sides**, not the sides of the screen. **Sync both sides** edits left and right together: leave it on for coordinated changes, or turn it off for separate left and right controls, for example to close one eyelid.
 
-**Head rotation** turns the head, the same as selecting the head bone in the **Body** tab. **Reset head** clears only that rotation.
-
-A **Reset** gives that part of the face back to the game's current expression, which is not always neutral. For a clean start, click **Neutral face**: it sets every control to 0, and from then on **Reset** on a single control sets it to 0 too. **Reset face** gives the character its own expression back. If you see **Edits retained; waiting for game update**, your edits are safe; click the game window to continue.
+If you see **Edits retained; waiting for game update**, your edits are safe; click the game window to continue.
 
 <a id="head"></a>
 ### Head, skin tone and cinematic head (Forbidden West)
@@ -611,11 +630,14 @@ Horizon Light Studio and Poses/
   atmospherics/
   weather/
   postprocess/
+  expressions/
+    HFW/
+    HZDR/
 ```
 
-The folders are created automatically when a valid pose is saved. The tool folder must be writable. When moving to a new release folder, copy your **poses**, **atmospherics**, **weather** and **postprocess** folders too. Pose names can contain any language, including Chinese. They cannot contain characters that Windows does not allow in file names, such as `/`, `\`, `:` or `*`.
+The folders are created automatically when a valid pose is saved. The tool folder must be writable. When moving to a new release folder, copy your **poses**, **expressions**, **atmospherics**, **weather** and **postprocess** folders too. Pose names can contain any language, including Chinese. They cannot contain characters that Windows does not allow in file names, such as `/`, `\`, `:` or `*`.
 
-A pose file stores the body, the face and the **rootBone** offset. Loading gives you a still pose at the character’s current place, which you can edit further. It does not store edits of clothes, hair and muscles, the head or skin tone, lights, camera, outfit, weapons or the animation it came from. Poses cannot be shared between the two games.
+A pose file stores the body, the face and the **rootBone** offset. Loading gives you a still pose at the character’s current place, which you can edit further. It stores the resulting value of every face channel, not the expression sliders. It does not store edits of clothes, hair and muscles, the head or skin tone, lights, camera, outfit, weapons or the animation it came from. Poses cannot be shared between the two games.
 
 In Forbidden West you can load a pose onto another person. The tool adjusts it to their build and skips facial controls they do not have. A pose of an animal or machine fits only the same kind of skeleton.
 
