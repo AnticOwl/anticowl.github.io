@@ -7,9 +7,14 @@ permalink: /horizon-light-studio/
 tags: Screenshooting
 ---
 
-Horizon Light Studio and Poses **0.80** adds a lighting and posing studio to both Horizon games. Place spotlights and omnidirectional lights and leave each one exactly where you put it. Pose anyone in the scene, body and face, inside or outside photo mode. Change the sun and moon, the weather, the sky and fog, and the look of the final picture. It's free.
+Horizon Light Studio and Poses **0.81** adds a lighting and posing studio to both Horizon games. Place spotlights and omnidirectional lights and leave each one exactly where you put it. Pose anyone in the scene, body and face, inside or outside photo mode. Change the sun and moon, the weather, the sky and fog, and the look of the final picture. It's free.
 
-This guide was updated on **20 December 2026** for version 0.80.
+This guide was updated on **22 December 2026** for version 0.81.
+
+### New in 0.81
+
+- **Animations tab** (both games): all of Aloy's full body animations instead of only the attacks, bow and aim, about 3000 in Forbidden West. Pick a category such as climbing, jumping or combat, or search by name. See [Animations](#animations).
+- **Weapons follow the animation** (Forbidden West): an animation that needs a weapon puts it in Aloy's hands, inside and outside photo mode. It comes off her back at the same moment as in the game, the bow and slingshot string follows her hand, and the weapon has its real size.
 
 ### New in 0.80
 
@@ -29,7 +34,7 @@ This is the biggest update so far. Zero Dawn Remastered now has nearly everythin
 - **Pose anyone**, not only Aloy, inside and outside photo mode, up to 16 at once. See [Choose a character](#characters).
 - **Freeze everybody** outside photo mode, and posing while a camera tool has paused the game.
 - Weapons and things in people's hands follow the pose, and cloth falls into place.
-- Faces, native poses and combat animations work on everybody.
+- Faces, native poses and animations work on everybody.
 - The spine, neck and fingers bend instead of stretching.
 
 **Forbidden West**
@@ -96,6 +101,7 @@ This is the biggest update so far. Zero Dawn Remastered now has nearly everythin
 <tr><td>Lights</td><td>Photo mode</td><td>Photo mode</td></tr>
 <tr><td>Manual exposure (EV)</td><td>Photo mode, <strong>Misc</strong> tab</td><td>Use <strong>Auto exposure</strong> on the Post process tab</td></tr>
 <tr><td>Poses and face</td><td>Any character, inside and outside photo mode</td><td>Any character, inside and outside photo mode</td></tr>
+<tr><td>Animations tab</td><td>Yes; Aloy gets a spear or bow in photo mode</td><td>Yes; Aloy gets the right weapon, inside and outside photo mode</td></tr>
 <tr><td>Clothes, hair and muscles</td><td>No</td><td>Yes</td></tr>
 <tr><td>Head swap, skin tone, cinematic head</td><td>No</td><td>Yes</td></tr>
 <tr><td>Sun, moon and indirect lighting</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode</td></tr>
@@ -119,9 +125,9 @@ This is the biggest update so far. Zero Dawn Remastered now has nearly everythin
 <a id="setup"></a>
 ## Set up the tool
 
-**Download the tool [HERE](https://anticowl.github.io/files/Horizon_LightStudio_and_Poses_0.80.zip)**
+**Download the tool [HERE](https://anticowl.github.io/files/Horizon_LightStudio_and_Poses_0.81.zip)**
 
-1. Extract the **Horizon Light Studio and Poses 0.80** archive to a folder of your choice. Keep `HorizonLightStudio.exe`, `HorizonLightOverlay.dll` and `HorizonLightsRuntime.dll` together. If you have saved poses, copy your old **poses** folder into it.
+1. Extract the **Horizon Light Studio and Poses 0.81** archive to a folder of your choice. Keep `HorizonLightStudio.exe`, `HorizonLightOverlay.dll` and `HorizonLightsRuntime.dll` together. If you have saved poses, copy your old **poses** folder into it.
 2. Start the game and load a save. If an earlier version of Light Studio is already loaded, restart the game first.
 3. Enter photo mode. You only need it for lights and for the manual exposure in Zero Dawn Remastered. Posing, the sun and moon, the weather, the atmosphere and the post process work outside photo mode too.
 4. Run `HorizonLightStudio.exe` and return to the game window. The panel appears. Its header shows the game, the tool version and the build number.
@@ -532,11 +538,19 @@ Save your pose before you release the character or leave photo mode if you want 
 
 Under **Native poses and playback**, choose a named pose and use the time slider to select a frame. **Play**, **Reset time**, speed and **Ping-pong** control playback. Native pose names use a fixed English list in both games, independently of the game’s language.
 
-**Combat animations** has a searchable list of available clips, including melee attacks and bow aiming. Select a clip, scrub **Clip time**, or use **Play**, **Loop** and speed. Bone offsets stay applied over the animation. **Use game pose** stops the animation and, for Aloy, gives her the original weapon back.
+Aloy's animations are on their own tab: open **Poses → Animations**. It lists all her full body animations, about 3000 in Forbidden West.
 
-**For Aloy with a weapon:** draw the weapon you want *before* you enter photo mode. If you enter without one and then choose a combat animation, the weapon, bowstring or arrow can be out of place. This is still unfinished in both games.
+1. Choose a **Category**, such as **Climb**, **Jump** or **On_Ground|Combat**, or keep **All**. With All, the name of each category is shown on the right of its first clip.
+2. Type part of a name in **Find animation** to narrow the list down. Hover over a clip to see where it sits in the game and how long it lasts.
+3. Select a clip, scrub **Clip time**, or use **Play**, **Loop** and speed. Some clips are a single pose.
 
-**Other characters:** in both games, both lists also work for other people. They use Aloy’s animations, adjusted to the length of the character’s bones. Weapons are switched only for Aloy, in photo mode. Animals and machines do not have these lists, but you can pose their bones by hand.
+Bone offsets from the Body tab stay applied over the animation. **Use game pose** stops the animation and gives Aloy her own weapon back.
+
+**Weapons in Forbidden West:** an animation that needs a weapon puts it in Aloy's hands, inside and outside photo mode, if she has it with her: spear, bows, slingshot, tripwire, rope gun, heavy crossbow, javelin, boomerang, gauntlet or pull tool. In an animation that draws a weapon, it goes from her back to her hand at the same moment as in the game, and it has its real size in her hands. The string of a bow or slingshot follows her hand in animations that draw or hold it, and is released right after the start of one that fires. Weapons she doesn't have aren't shown, and outside photo mode the game decides whether there is an arrow on the bow.
+
+**Weapons in Zero Dawn Remastered:** in photo mode, a combat animation gives Aloy a spear or a bow. Draw the weapon you want *before* you enter photo mode; otherwise the weapon, bowstring or arrow can be out of place.
+
+**Other characters:** in both games, the native poses and the animations also work for other people. They use Aloy's animations, adjusted to the length of the character's bones. Weapons are switched only for Aloy. On animals and machines the Animations tab says it only works on people, but you can pose their bones by hand.
 
 <a id="face"></a>
 ### Facial controls
@@ -629,7 +643,7 @@ If the saved-pose list is empty, check the folder path displayed in the panel an
 <a id="credits"></a>
 ## Credits
 
-A very big thank you to **Frans Bouma** for his huge help with this tool, and for all the additions and fixes. He worked on the sun and moon controls, the sharper shadows, posing for every character in Forbidden West and the new interface. In 0.80 he added the post process, atmospherics and weather tabs in Forbidden West, the presets, the head swap, skin tone and cinematic head, the clothes, hair and muscles, the better IK, and many fixes.
+A very big thank you to **Frans Bouma** for his huge help with this tool, and for all the additions and fixes. He worked on the sun and moon controls, the sharper shadows, posing for every character in Forbidden West and the new interface. In 0.80 he added the post process, atmospherics and weather tabs in Forbidden West, the presets, the head swap, skin tone and cinematic head, the clothes, hair and muscles, the better IK, and many fixes. In 0.81 he added the Animations tab and the weapons that follow the animations.
 
 Thanks to **Spectral Lens** for testing, for the help and for the video.
 
