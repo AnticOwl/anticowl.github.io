@@ -9,20 +9,24 @@ tags: Screenshooting
 
 Horizon Light Studio and Poses **0.81** adds a lighting and posing studio to both Horizon games. Place spotlights and omnidirectional lights and leave each one exactly where you put it. Pose anyone in the scene, body and face, inside or outside photo mode. Change the sun and moon, the weather, the sky and fog, and the look of the final picture. It's free.
 
-This guide was updated on **22 December 2026** for version 0.81 (build 72).
+This guide was updated on **23 December 2026** for version 0.81 (build 115).
 
 ### New in 0.81
 
 - **Animations tab** (both games): all of Aloy's full body animations instead of only the attacks, bow and aim, about 3000 in Forbidden West. Pick a category such as climbing, jumping or combat, or search by name. See [Animations](#animations).
-- **Weapons follow the animation** (Forbidden West): an animation that needs a weapon puts it in Aloy's hands, inside and outside photo mode. It comes off her back at the same moment as in the game, the bow and slingshot string follows her hand, and the weapon has its real size.
-- **Photo mode expressions on anyone** (Forbidden West): the 40 expressions of the photo mode as sliders, for every character with a face, inside and outside photo mode. See [Facial controls](#face).
+- **Weapons follow the animation:** an animation that needs a weapon puts it in Aloy's hands. In Forbidden West inside and outside photo mode: it comes off her back at the same moment as in the game, the bow and slingshot string follows her hand, and the weapon has its real size. In Zero Dawn Remastered in photo mode, for every weapon she can own. See [Animations](#animations).
+- **Photo mode expressions on anyone** (both games): the expressions of the photo mode as sliders, 40 in Forbidden West and 6 in Zero Dawn Remastered, for every character with a face, inside and outside photo mode. See [Facial controls](#face).
 - **Save your own expressions** (both games): save a face as an expression with its own slider, and use it on anybody.
 - **Opacity** for the bones and gizmo, so you can see the character through them.
 - **Native poses** are now a plain list of still poses.
-- **Machine and animal animations** (Forbidden West): the Animations tab lists the selected machine's or animal's own animations, for example about 190 for a Charger. See [Animations](#animations).
-- **Hair, brow and eye colors** (Forbidden West): Aloy's hair in colors of your own (roots, tips and brightness), another hair color for other people, and the color of the brows and of the eyes. See [Head and colors](#head).
-- **Aloy's look presets** (Forbidden West): save her skin tone and her hair, brow and eye colors, and load them again. See [Misc](#misc).
-- **Full-size textures** (Forbidden West): hair, head, body and clothes at full size, also outside photo mode, where the game normally loads Aloy's at half size.
+- **Machine and animal animations** (both games): the Animations tab lists the selected machine's or animal's own animations, for example about 190 for a Charger in Forbidden West. See [Animations](#animations).
+- **Hair, brow and eye colors** (both games): Aloy's hair in colors of your own (roots, tips and brightness), and the color of her skin, brows and eyes. In Forbidden West also for other people, with another hair color of the game. See [Head and colors](#head).
+- **Aloy's look presets** (both games): save her skin tone and her hair, brow and eye colors, and load them again. See [Misc](#misc).
+- **Full-size textures** (both games): hair, head, body and clothes at full size, also outside photo mode, where the game normally loads Aloy's at half size.
+- **Armor colors** (Forbidden West): the 8 dye colors of Aloy's outfit, a color for leather, linen, metal and the other materials, and hiding the worn spots, with presets of their own. See [Misc](#misc).
+- **Clothes, hair and muscles** (Zero Dawn Remastered): pose them as in Forbidden West. **Move the whole piece** makes a cape or a strap move like an arm instead of stretching. Clothes, braids and the loose parts of weapons stand still on a posed character in both games. See [Clothes, hair and muscles](#layers).
+- **Tone** (Zero Dawn Remastered): black point, highlight boost, highlight roll-off and gamma, as in Forbidden West. See [Post process](#post).
+- **Keep bone lengths for people** (Forbidden West): the spine, neck, shoulders, fingers and toes bend instead of stretching, as they already did in Zero Dawn Remastered. See [Body](#poses).
 - **Allow hotsample** (both games): the picture fills a window of any shape, also a portrait one such as 4:5 or 9:16, without black bars. See [Hotsampling](#hotsample).
 
 ### New in 0.80
@@ -110,14 +114,15 @@ This is the biggest update so far. Zero Dawn Remastered now has nearly everythin
 <tr><td>Lights</td><td>Photo mode</td><td>Photo mode</td></tr>
 <tr><td>Manual exposure (EV)</td><td>Photo mode, <strong>Misc</strong> tab</td><td>Use <strong>Auto exposure</strong> on the Post process tab</td></tr>
 <tr><td>Poses and face</td><td>Any character, inside and outside photo mode</td><td>Any character, inside and outside photo mode</td></tr>
-<tr><td>Animations tab</td><td>Yes; Aloy gets a spear or bow in photo mode</td><td>Yes; Aloy gets the right weapon, inside and outside photo mode</td></tr>
-<tr><td>Clothes, hair and muscles</td><td>No</td><td>Yes</td></tr>
-<tr><td>Head swap, skin tone, cinematic head</td><td>No</td><td>Yes</td></tr>
-<tr><td>Hair, brow and eye colors, look presets, full-size textures</td><td>No</td><td>Yes</td></tr>
-<tr><td>Animations for machines and animals</td><td>No, pose them by hand</td><td>Yes, their own animations</td></tr>
+<tr><td>Animations tab</td><td>Yes; Aloy gets the right weapon in photo mode</td><td>Yes; Aloy gets the right weapon, inside and outside photo mode</td></tr>
+<tr><td>Clothes, hair and muscles</td><td>Yes, with Move the whole piece</td><td>Yes</td></tr>
+<tr><td>Head swap, cinematic head</td><td>No</td><td>Yes</td></tr>
+<tr><td>Skin tone, hair, brow and eye colors, look presets, full-size textures</td><td>Aloy</td><td>Aloy and other people</td></tr>
+<tr><td>Armor colors</td><td>No</td><td>Aloy</td></tr>
+<tr><td>Animations for machines and animals</td><td>Yes, their own animations</td><td>Yes, their own animations</td></tr>
 <tr><td>Sun, moon and indirect lighting</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode</td></tr>
 <tr><td>Atmospherics and weather</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode</td></tr>
-<tr><td>Post process</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode, plus Tone and Sharpness</td></tr>
+<tr><td>Post process</td><td>Inside and outside photo mode, with Tone</td><td>Inside and outside photo mode, with Tone and Sharpness</td></tr>
 <tr><td>Hero lights and texture detail</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode</td></tr>
 <tr><td>Allow hotsample (portrait windows)</td><td>Yes</td><td>Yes</td></tr>
 </tbody>
@@ -139,7 +144,7 @@ This is the biggest update so far. Zero Dawn Remastered now has nearly everythin
 
 **Download the tool [HERE](https://anticowl.github.io/files/Horizon_LightStudio_and_Poses_0.81.zip)**
 
-1. Extract the **Horizon Light Studio and Poses 0.81** archive to a folder of your choice. Keep `HorizonLightStudio.exe`, `HorizonLightOverlay.dll` and `HorizonLightsRuntime.dll` together. If you have saved poses, copy your old **poses** folder into it.
+1. Extract the **Horizon Light Studio and Poses 0.81** archive to a folder of your choice. Keep `HorizonLightStudio.exe`, `HorizonLightOverlay.dll` and `HorizonLightsRuntime.dll` together. If you have saved poses or presets, copy your old **poses**, **expressions**, **atmospherics**, **weather**, **postprocess**, **looks** and **armor** folders into it.
 2. Start the game and load a save. If an earlier version of Light Studio is already loaded, restart the game first.
 3. Enter photo mode. You only need it for lights and for the manual exposure in Zero Dawn Remastered. Posing, the sun and moon, the weather, the atmosphere and the post process work outside photo mode too.
 4. Run `HorizonLightStudio.exe` and return to the game window. The panel appears. Its header shows the game, the tool version and the build number.
@@ -190,7 +195,7 @@ Use the list beside **+ Spot** and **+ Omni** to select an existing light. It co
 <thead><tr><th scope="col">Control</th><th scope="col">How to use it</th></tr></thead>
 <tbody>
 <tr><td><strong>Move to camera</strong></td><td>Select a light, put the camera where you want the lamp and aim at the subject. Click once to copy the camera position and orientation. The local rotation offsets reset to zero. Move the camera away again to inspect the light.</td></tr>
-<tr><td><strong>XYZ</strong></td><td>Edit the light’s world position numerically. This is useful for matching a placement or moving the light along a single axis.</td></tr>
+<tr><td><strong>X / Y / Z</strong></td><td>Edit the light’s world position numerically. This is useful for matching a placement or moving the light along a single axis.</td></tr>
 <tr><td><strong>P / Y / R</strong></td><td>Adjust pitch, yaw and roll in degrees. Pitch tilts the spot, yaw turns it sideways and roll rotates it around its aim. Roll can be hard to see on a circular beam.</td></tr>
 <tr><td><strong>Gizmos</strong></td><td>Drag a colored arrow to move the selected light along a world axis, a square to move in a plane, or a ring to rotate it. All handles are shown together. Hold <strong>Alt</strong> while dragging for finer control. Move the camera away from a newly created light to see its handles.</td></tr>
 <tr><td><strong>Light shape</strong></td><td>Shows the spot cone or the omni’s radius as a wireframe. Its origin stays attached to the light as you change the camera angle.</td></tr>
@@ -356,7 +361,7 @@ The **Post process** tab changes the effects the game puts on the final picture.
 <tr><td><strong>Auto white balance</strong></td><td>Strength, maximum correction and target color.</td></tr>
 <tr><td><strong>Color grading</strong></td><td>The strength of the game's color grading and of the photo mode filters, the color of smoke and other transparent effects, and the depth bias of reflections.</td></tr>
 <tr><td><strong>Color balance</strong></td><td>Colder or warmer, greener or more magenta, without changing the brightness.</td></tr>
-<tr><td><strong>Tone</strong> (Forbidden West)</td><td>Black point, highlight boost, highlight roll-off and gamma. A higher black point with some highlight boost gives more contrast.</td></tr>
+<tr><td><strong>Tone</strong></td><td>Black point, highlight boost, highlight roll-off and gamma. A higher black point with some highlight boost gives more contrast.</td></tr>
 <tr><td><strong>Sharpness</strong> (Forbidden West)</td><td>The sharpening of the final picture. It replaces the sharpness from the graphics settings while it's overridden, without changing that setting.</td></tr>
 <tr><td><strong>Bloom</strong></td><td>Strength, where it starts (<strong>Threshold</strong>, lower gives more bloom) and where it's at full strength (<strong>White point</strong>). Bloom must be on in the game's graphics settings.</td></tr>
 <tr><td><strong>Lens ghosts</strong></td><td>The soft and sharp colored reflections of bright lights. They exist in the game but are switched off; the override switches them on. Each ghost has its own color and scale. Needs bloom.</td></tr>
@@ -384,7 +389,7 @@ The **Atmospherics**, **Weather** and **Post process** tabs each have a **Preset
 - **Atmospherics** and **Weather** presets store all values on the tab as they are when you save, including the ones you didn't change. So you can save what the game shows at that moment and change it later. Loading one overrides everything on the tab; the values no longer follow the time of day and the weather until you switch the overrides off.
 - A **Post process** preset stores only the effects you overrode. Loading it gives the other effects back to the game.
 
-Presets are kept beside the tool, in the folders **atmospherics**, **weather** and **postprocess**, with a separate folder for each game. When you move to a new version, copy these folders along with **poses**, **expressions** and **looks**. Settings that aren't in a preset are lost when the game closes.
+Presets are kept beside the tool, in the folders **atmospherics**, **weather** and **postprocess**, with a separate folder for each game. When you move to a new version, copy these folders along with **poses**, **expressions**, **looks** and **armor**. Settings that aren't in a preset are lost when the game closes.
 
 <a id="misc"></a>
 ## Misc: hero lights, textures and Aloy
@@ -398,6 +403,8 @@ The **Misc** tab has these options:
 - **Other hair color**, **Brow color** and the **eye colors** (Forbidden West): Aloy's colors, the same as on the [Face tab](#head).
 - **Full-size textures** (Forbidden West): loads Aloy's textures at full size, also outside photo mode. It's on by default for her.
 - **Presets** (Forbidden West): save Aloy's look and load it again: her skin tone and the colors of her hair, brows and eyes. A preset only keeps what you changed; loading one gives her everything else back as her own. What isn't in a preset is lost when the game closes.
+- **Armor colors** (Forbidden West): the colors of what Aloy wears. **Dye colors** are the 8 colors of the parts that can be dyed; **Test colors** shows which part has which color, as that depends on the outfit. **Hide worn spots** shows leather, cloth and metal as new. **Materials** gives leather, linen, metal and so on a color of their own, also what can't be dyed: the game multiplies it with the dye or with a color of the outfit, so a dark part can't become light. She keeps the colors with another outfit too, until you switch them off or close the game. The **Presets** in Armor colors are separate from her look presets, so you can combine any armor with any look.
+- **Aloy** (Zero Dawn Remastered): her **Skin tone**, **Other hair color** (roots, tips and brightness), **Brow color**, the **eye colors** and **Full-size textures**, with **Presets** for her look. She keeps them with every face paint, until you reset them or close the game.
 
 In Zero Dawn Remastered the manual [exposure](#exposure) is here too. These options work outside photo mode, stay active when you leave it and are not saved. **Switch all overrides off** on the Directional light tab does not change them.
 
@@ -419,7 +426,7 @@ You can pose any character in both games, inside or outside photo mode. Nobody i
 
 1. Open **Poses** and click **Pick in scene**.
 2. Move the mouse over a character. Its skeleton lights up and its name appears beside the cursor. Click to start posing it, or press **Esc** to cancel. If the game has no name for someone, you see **Unnamed character**.
-3. The character freezes. Its animation, movement and facial expressions stop until you release it. In Forbidden West its clothes, hair and the loose parts of its weapons stand still too.
+3. The character freezes. Its animation, movement and facial expressions stop until you release it. Its clothes, hair and the loose parts of its weapons stand still too.
 4. Pick more characters in the same way, up to **16**. Use the list to switch between the ones you are posing. Characters with the same name get a number, such as **Rebel Soldier (2)**.
 
 The weapons and other things a character holds move along with the pose, also in photo mode, and in Zero Dawn Remastered cloth falls into place after you pose someone. Picking works on other things with bones too, such as machines, animals, doors and weapons.
@@ -482,7 +489,7 @@ The bones and gizmo are visible only while the panel is. Press **F10** to hide e
 
 **Opacity:** the slider next to **Bones and gizmo** makes the bones and the gizmo see-through, so you can judge the pose underneath them. The tool remembers it.
 
-**Keep bone lengths:** moving a bone of the spine, neck or a finger bends the body towards it instead of stretching it. Untick it to move a bone away from the body on purpose.
+**Keep bone lengths:** moving a bone of the spine, neck, a shoulder, a finger or a toe bends the body towards it instead of stretching it. Untick it to move a bone away from the body on purpose.
 
 <a id="ik"></a>
 ### Hands, feet and IK
@@ -493,10 +500,10 @@ The hand or foot keeps its own direction while the limb bends. Turn it afterward
 
 To bend the forearm of a hand you already placed:
 
-1. Select the wrist and position the hand with XYZ or the arrows.
+1. Select the wrist and position the hand with X / Y / Z or the arrows.
 2. Select the elbow (`L_Arm_sjnt_1` or `R_Arm_sjnt_1`).
 3. Use a rotation ring to bend the forearm inward. You do not need to reset the hand first. The hand follows the forearm, so it leaves the spot where you placed it.
-4. **Reset current bone** on the elbow removes its manual edits while retaining the wrist's XYZ values.
+4. **Reset current bone** on the elbow removes its manual edits while retaining the wrist's X / Y / Z values.
 
 <a id="machines"></a>
 ### Machines and animals
@@ -506,7 +513,7 @@ Nearly all bones of machines and animals use IK. Moving a bone bends the part it
 The first bones after the hips, such as the start of a rear leg or the tail, have nothing above them that can bend: they swing around the hips at the same distance. Untick **Keep bone lengths** to move these away from the body. The help of **Position** tells you what the selected bone does.
 
 <a id="layers"></a>
-### Clothes, hair and muscles (Forbidden West)
+### Clothes, hair and muscles
 
 The list above **Bones and gizmo** chooses which bones you see and edit:
 
@@ -519,6 +526,8 @@ Each group keeps its own edits, which stay active when you switch to another gro
 Clothes and hair have no hierarchy. The lines only show which bones belong to the same piece; moving one doesn't move the others. People of the same tribe share one skeleton with the clothes and hair of all of them, so many of these bones do nothing on a given character: use **Find bone**, or click a joint on the character.
 
 While you edit, the clothes follow the body and stand still again about 1.5 seconds after your last change. Aloy's own hair and braids have no bones, so they can't be posed, but they stand still while she's posed. These edits are not saved with a pose.
+
+**Move the whole piece** (Zero Dawn Remastered): moving one point of a cape, skirt or strap takes the rest of that piece along, like lifting a hand moves the whole arm, instead of stretching it. The piece keeps its length. Untick it to move single points.
 
 <a id="bone-colors"></a>
 ### Bone colors and resets
@@ -576,11 +585,11 @@ Bone offsets from the Body tab stay applied over the animation. **Use game pose*
 
 **Weapons in Forbidden West:** an animation that needs a weapon puts it in Aloy's hands, inside and outside photo mode, if she has it with her: spear, bows, slingshot, tripwire, rope gun, heavy crossbow, javelin, boomerang, gauntlet or pull tool. In an animation that draws a weapon, it goes from her back to her hand at the same moment as in the game, and it has its real size in her hands. The string of a bow or slingshot follows her hand in animations that draw or hold it, and is released right after the start of one that fires. Weapons she doesn't have aren't shown, and outside photo mode the game decides whether there is an arrow on the bow.
 
-**Weapons in Zero Dawn Remastered:** in photo mode, a combat animation gives Aloy a spear or a bow. Draw the weapon you want *before* you enter photo mode; otherwise the weapon, bowstring or arrow can be out of place.
+**Weapons in Zero Dawn Remastered:** in photo mode, an animation that needs a weapon puts it in Aloy's hands, if she has it: bows, Blast Sling, Tripcaster, Ropecaster, Rattler, Tearblaster, Icerail, Forgefire, Stormslinger or spear. The name of the animation says which one, for example `slingshot` for the Blast Sling or `sonicblaster` for the Tearblaster. Animations for heavy weapons, the ones she picks up, give no weapon. If the bowstring or the arrow is out of place, draw the bow before you enter photo mode.
 
 **Other characters:** in both games, the native poses and the animations also work for other people. They use Aloy's animations, adjusted to the length of the character's bones. Weapons are switched only for Aloy.
 
-**Machines and animals:** in Forbidden West, the Animations tab lists the selected machine's or animal's own animations instead, for example about 190 for a Charger. They play on the machine itself, which stays in place. Animations whose name can't be found in the game are in the category **Unnamed**. In Zero Dawn Remastered, machines and animals can only be posed by hand.
+**Machines and animals:** in Forbidden West, the Animations tab lists the selected machine's or animal's own animations instead, for example about 190 for a Charger. They play on the machine itself, which stays in place. Animations whose name can't be found in the game are in the category **Unnamed**. In Zero Dawn Remastered they work the same, with the names of the game.
 
 <a id="face"></a>
 ### Facial controls
@@ -591,7 +600,7 @@ Open **Poses → Face**. At the top are **Reset face**, **Neutral face** and the
 
 #### Expressions
 
-- **Photo mode** (Forbidden West): a slider for each of the 40 expressions of the photo mode, such as Focused, Amused, Wonder or Determined. They work for everybody with a face, inside and outside photo mode. At 1 the face has exactly that expression; below 1 part of its own expression stays. Several sliders can be used at the same time.
+- **Photo mode:** a slider for each expression of the photo mode, 40 in Forbidden West, such as Focused, Amused, Wonder or Determined, and 6 in Zero Dawn Remastered. Open photo mode once so the tool can read them. They work for everybody with a face, inside and outside photo mode. At 1 the face has exactly that expression; below 1 part of its own expression stays. Several sliders can be used at the same time.
 - **Saved:** your own expressions. Click **Save expression** to save the face as it is now, with all its channels, as an expression with a slider of its own. Your edits are replaced by that slider at 1, so the face looks the same. Saved expressions work for everybody with a face, in both games.
 
 Saved expressions are `.hlexpr` files in `expressions/HFW` or `expressions/HZDR` beside the tool. Every file in the folder gets a slider: delete a file to remove its expression. Keep the **expressions** folder when you update.
@@ -635,7 +644,7 @@ These are on the **Face** tab, for the selected character, under **Head specific
 - **Cinematic head** shows the most detailed version of the face, which the game normally keeps for cutscenes. Other characters then also show their body, hair and clothes in full detail.
 - **Full-size textures** loads the character's hair, head, body and clothes at full size. It's off by default for others and ends when they're released. It needs more video memory for every character.
 
-**Reset** gives a character its own color back, and so does releasing the character. None of these are saved with a pose. For Aloy, skin tone, the cinematic head and her hair, brow and eye colors are also on the [Misc](#misc) tab, where they work without posing her; she keeps them until you change them back or close the game.
+**Reset** gives a character its own color back, and so does releasing the character. None of these are saved with a pose. For Aloy, skin tone, the cinematic head and her hair, brow and eye colors are also on the [Misc](#misc) tab, where they work without posing her; she keeps them until you change them back or close the game. In Zero Dawn Remastered, Aloy's skin tone and colors are on the Misc tab only.
 
 Leaving photo mode releases only the characters you started posing in photo mode. In Zero Dawn Remastered it also resets Aloy's body, face and animation playback if you posed her there. Your placed lights and exposure stay as they are in both games. Save a pose before leaving if you want to reuse it.
 
@@ -694,7 +703,7 @@ If the saved-pose list is empty, check the folder path displayed in the panel an
 <a id="credits"></a>
 ## Credits
 
-A very big thank you to **Frans Bouma** for his huge help with this tool, and for all the additions and fixes. He worked on the sun and moon controls, the sharper shadows, posing for every character in Forbidden West and the new interface. In 0.80 he added the post process, atmospherics and weather tabs in Forbidden West, the presets, the head swap, skin tone and cinematic head, the clothes, hair and muscles, the better IK, and many fixes. In 0.81 he added the Animations tab, the weapons that follow the animations, the animations for machines and animals, the hair, brow and eye colors, Aloy's look presets and the full-size textures.
+A very big thank you to **Frans Bouma** for his huge help with this tool, and for all the additions and fixes. He worked on the sun and moon controls, the sharper shadows, posing for every character in Forbidden West and the new interface. In 0.80 he added the post process, atmospherics and weather tabs in Forbidden West, the presets, the head swap, skin tone and cinematic head, the clothes, hair and muscles, the better IK, and many fixes. In 0.81 he added the Animations tab, the weapons that follow the animations, the animations for machines and animals, the hair, brow and eye colors, Aloy's look presets, the full-size textures, the armor colors and the IK for people in Forbidden West.
 
 Thanks to **Spectral Lens** for testing, for the help and for the video.
 
