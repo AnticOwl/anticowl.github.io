@@ -99,7 +99,7 @@ By default the camera moves at 8 units per second (about metres). **Ctrl** multi
 
 ### Controller
 
-The first connected XInput controller works alongside the keyboard:
+Choose **Camera input** in the menu's Camera tab before turning the free camera on: **Keyboard + mouse** (the default) or **Controller**. With **Controller** selected, the first connected XInput controller drives the camera and the keyboard movement keys and mouse look are off. **Insert**, **Delete**, **Numpad 0**, **F8** and the other F keys still work. With **Keyboard + mouse** selected, the controller is ignored. The choice is saved in `BrutalCam.ini`.
 
 <div class="table_component" role="region" tabindex="0">
 <table>
@@ -127,7 +127,7 @@ The free camera starts from the current game view. Turning it off returns the vi
 
 Press **F8**. The window title shows the Brutal_Cam version.
 
-* **Camera**: live status (free camera, pause, position, pitch, yaw, roll and FOV), whether the IGCS Connector is connected, and buttons for **Free camera**, **Pause**, **HUD**, **High detail**, **Depth of field**, **Supersampling 4x** and **Reset FOV + roll**. An option shows a small status line while the menu is closed.
+* **Camera**: the camera input choice (**Keyboard + mouse** or **Controller**), live status (free camera, pause, position, pitch, yaw, roll and FOV), whether the IGCS Connector is connected, and buttons for **Free camera**, **Pause**, **HUD**, **High detail**, **Depth of field**, **Supersampling 4x** and **Reset FOV + roll**. An option shows a small status line while the menu is closed.
 * **Settings**: movement speed, the Ctrl and Alt multipliers, arrow-key look speed, mouse sensitivity, roll speed and zoom speed. There are also **Invert mouse Y**, **Invert strafe** and **Invert yaw** options, and the colour theme: one base colour set by hue, lightness and saturation, with **Brutal red**, **Steel** and **Gold** presets.
 * **Keys**: every control.
 
