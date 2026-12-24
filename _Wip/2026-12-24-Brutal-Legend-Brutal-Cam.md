@@ -11,7 +11,7 @@ Brütal Legend is an action-adventure from Double Fine set in a world inspired b
 ## Required
 
 * **Brütal Legend** on PC (Steam, 32-bit build).
-* [Brutal_Cam 1.2.2](https://anticowl.github.io/files/Brutal_Cam_1.2.2.zip). Download and extract the ZIP containing **BrutalCamInjector.exe** and **BrutalCam.dll**.
+* [Brutal_Cam 1.3.0](https://anticowl.github.io/files/Brutal_Cam_1.3.0.zip). Download and extract the ZIP containing **BrutalCamInjector.exe** and **BrutalCam.dll**.
 
 ## Optional
 
