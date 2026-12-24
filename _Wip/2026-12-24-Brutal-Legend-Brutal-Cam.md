@@ -129,6 +129,7 @@ Press **F8**. The window title shows the Brutal_Cam version.
 
 * **Camera**: the camera input choice (**Keyboard + mouse** or **Controller**), live status (free camera, pause, position, pitch, yaw, roll and FOV), whether the IGCS Connector is connected, and buttons for **Free camera**, **Pause**, **HUD**, **High detail**, **Depth of field**, **Supersampling 4x** and **Reset FOV + roll**. An option shows a small status line while the menu is closed.
 * **Settings**: movement speed, the Ctrl and Alt multipliers, arrow-key look speed, mouse sensitivity, roll speed and zoom speed. There are also **Invert mouse Y**, **Invert strafe** and **Invert yaw** options, and the colour theme: one base colour set by hue, lightness and saturation, with **Brutal red**, **Steel** and **Gold** presets.
+* **Settings** also has **Keep the game running on Alt+Tab (no pause menu)**, on by default. The game is not told that it lost focus, so it does not open its pause menu when you switch to another window, and the mouse is released while the other window is in front.
 * **Keys**: every control.
 
 ## Image quality
@@ -162,6 +163,8 @@ Brütal Legend must run in **windowed** mode for SRWE resizing.
 Supersampling and high detail can be combined with hotsampling, but very large sizes with 4× supersampling need a lot of video memory.
 
 ## Troubleshooting
+
+* **The pause menu opens on Alt+Tab.** Check that **Keep the game running on Alt+Tab** is on in the Settings tab. The option needs the F8 menu to be working.
 
 * **The menu does not appear with F8.** Open `BrutalCam.log` and look for the `menu overlay` line. Make sure the first line says `Brutal_Cam 1.3.0` (or later). If an older version is listed, the game is still using an old DLL. Close the game, replace the DLL and start again.
 * **The camera does not move.** The free camera only holds its position while the game is paused. **Insert** pauses the game automatically. Check that Num Lock is on.
