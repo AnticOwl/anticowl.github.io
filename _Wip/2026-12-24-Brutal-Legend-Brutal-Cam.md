@@ -6,7 +6,7 @@ image:  BRUTAL_POST.jpg
 tags: Screenshooting
 ---
 
-Brütal Legend is an action-adventure from Double Fine set in a world inspired by heavy metal album covers. You play Eddie Riggs, a roadie who must fight his way through a land of demons, hot rods and rock gods. Brutal_Cam adds a free camera that works while the game is paused, plus HUD removal, roll, FOV, depth of field, high-detail rendering, 4× supersampling and IGCS Connector support.
+Brütal Legend is an action-adventure from Double Fine set in a world inspired by heavy metal album covers. You play Eddie Riggs, a roadie who must fight his way through a land of demons, hot rods and rock gods. Brutal_Cam adds a free camera that works while the game is paused, with keyboard or controller, plus HUD removal, roll, FOV, depth of field, high-detail rendering, 4× supersampling and IGCS Connector support.
 
 ## Required
 
@@ -15,6 +15,7 @@ Brütal Legend is an action-adventure from Double Fine set in a world inspired b
 
 ## Optional
 
+* An Xbox / XInput controller for gamepad camera control.
 * [SRWE (Simple Runtime Window Editor)](https://github.com/dtgDTGdtg/SRWE) for hotsampling (custom render sizes and aspect ratios).
 * ReShade with full add-on support, the **32-bit** IGCS Connector add-on and the IGCS DOF shader for the IGCS depth-of-field workflow.
 * DXVK or dgVoodoo work with Brutal_Cam. The menu is drawn through their Direct3D 9 interface.
@@ -96,6 +97,30 @@ Enable **Num Lock**. With the menu closed and the game focused:
 
 By default the camera moves at 8 units per second (about metres). **Ctrl** multiplies the speed by 6 and **Alt** by 0.15. Both multipliers can be changed in the menu. While the menu is open, the camera keys are ignored and the menu has its own mouse cursor.
 
+### Controller
+
+The first connected XInput controller works alongside the keyboard:
+
+<div class="table_component" role="region" tabindex="0">
+<table>
+<thead><tr><th>Action</th><th>Controller</th></tr></thead>
+<tbody>
+<tr><td>Free camera on / off</td><td><strong>Back + A</strong></td></tr>
+<tr><td>Hide / restore the HUD</td><td><strong>Back + B</strong></td></tr>
+<tr><td>Pause / resume the game</td><td><strong>Back + X</strong></td></tr>
+<tr><td>Move forward / backward and left / right</td><td><strong>Left stick</strong></td></tr>
+<tr><td>Look</td><td><strong>Right stick</strong></td></tr>
+<tr><td>Move up / down</td><td><strong>LT / RT</strong></td></tr>
+<tr><td>Roll left / right</td><td><strong>D-pad left / right</strong></td></tr>
+<tr><td>Zoom in / out (FOV)</td><td><strong>D-pad up / down</strong></td></tr>
+<tr><td>Move faster / slower (hold)</td><td><strong>Y / X</strong></td></tr>
+<tr><td>Reset zoom and roll</td><td><strong>B</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+**Y** and **X** use the same multipliers as **Ctrl** and **Alt**. The right-stick look speed and an **Invert controller Y** option are in the menu's Settings tab, and the Camera tab shows whether a controller is connected.
+
 The free camera starts from the current game view. Turning it off returns the view and FOV to where they were.
 
 ## Menu
@@ -138,7 +163,7 @@ Supersampling and high detail can be combined with hotsampling, but very large s
 
 ## Troubleshooting
 
-* **The menu does not appear with F8.** Open `BrutalCam.log` and look for the `menu overlay` line. Make sure the first line says `Brutal_Cam 1.2.2` (or later). If an older version is listed, the game is still using an old DLL. Close the game, replace the DLL and start again.
+* **The menu does not appear with F8.** Open `BrutalCam.log` and look for the `menu overlay` line. Make sure the first line says `Brutal_Cam 1.3.0` (or later). If an older version is listed, the game is still using an old DLL. Close the game, replace the DLL and start again.
 * **The camera does not move.** The free camera only holds its position while the game is paused. **Insert** pauses the game automatically. Check that Num Lock is on.
 * **Nothing happens after injection.** The log says whether the game build is supported. Only the Steam 32-bit build is supported.
 
