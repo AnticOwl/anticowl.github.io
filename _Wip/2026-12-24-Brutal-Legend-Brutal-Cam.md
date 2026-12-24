@@ -121,6 +121,8 @@ Choose **Camera input** in the menu's Camera tab before turning the free camera 
 
 **Y** and **X** use the same multipliers as **Ctrl** and **Alt**. The right-stick look speed and an **Invert controller Y** option are in the menu's Settings tab, and the Camera tab shows whether a controller is connected.
 
+Brutal_Cam's keys never reach the game: **F7** to **F11**, **Insert**, **Delete** and **Numpad 0** always, and the numpad, arrow keys, **Ctrl** and **Alt** while the free camera is on. This keeps the game on controller controls when you use the keyboard hotkeys while playing with a controller.
+
 The free camera starts from the current game view. Turning it off returns the view and FOV to where they were.
 
 ## Menu
