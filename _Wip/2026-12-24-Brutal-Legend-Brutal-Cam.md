@@ -95,11 +95,11 @@ Enable **Num Lock**. With the menu closed and the game focused:
 </table>
 </div>
 
-By default the camera moves at 8 units per second (about metres). **Ctrl** multiplies the speed by 6 and **Alt** by 0.15. Both multipliers can be changed in the menu. While the menu is open, the camera keys are ignored and the menu has its own mouse cursor.
+By default the camera moves at 8 units per second (about metres). **Ctrl** multiplies the speed by 6 and **Alt** by 0.15. Both multipliers can be changed in the menu. While the menu is open, the camera keys are ignored, the game does not react to the mouse, keyboard or controller, and the menu has its own mouse cursor.
 
 ### Controller
 
-Choose **Camera input** in the menu's Camera tab before turning the free camera on: **Keyboard + mouse** (the default) or **Controller**. With **Controller** selected, the first connected XInput controller drives the camera and the keyboard movement keys and mouse look are off. **Insert**, **Delete**, **Numpad 0**, **F8** and the other F keys still work. With **Keyboard + mouse** selected, the controller is ignored. The choice is saved in `BrutalCam.ini`.
+Choose **Camera input** in the menu's Camera tab before turning the free camera on: **Keyboard + mouse** (the default) or **Controller**. With **Controller** selected, the first connected XInput controller drives the camera and the keyboard movement keys and mouse look are off. **Insert**, **Delete**, **Numpad 0**, **F8** and the other F keys still work. While the controller drives the free camera, the game does not see the controller, so its buttons do not open game menus. With **Keyboard + mouse** selected, the controller is ignored. The choice is saved in `BrutalCam.ini`.
 
 <div class="table_component" role="region" tabindex="0">
 <table>
