@@ -6,12 +6,12 @@ image:  DOTO_POST.jpg
 tags: Screenshooting
 ---
 
-Dishonored: Death of the Outsider is Arkane's standalone follow-up to Dishonored 2. You play Billie Lurk, a former assassin who sets out to kill the Outsider himself. Void Camera adds a free camera with keyboard or controller support, time stop, frame stepping, camera paths, HUD removal, post-process and shadow controls, and IGCS Connector support.
+Dishonored: Death of the Outsider is Arkane's standalone follow-up to Dishonored 2. You play Billie Lurk, a former assassin who sets out to kill the Outsider himself. Void Camera adds a free camera with keyboard or controller support, time stop, frame stepping, camera paths, HUD and cutscene black bar removal, post-process and shadow controls, and IGCS Connector support.
 
 ## Required
 
 * **Dishonored: Death of the Outsider** on PC, **Steam** or **GOG** (version 1.145).
-* [Void Camera 0.2.1](https://anticowl.github.io/files/VoidCameraDOTO_0.2.1.zip). Download and extract the ZIP containing **VoidCameraDOTOInjector.exe** and **VoidCameraDOTO.dll**.
+* [Void Camera 0.2.2](https://anticowl.github.io/files/VoidCameraDOTO_0.2.2.zip). Download and extract the ZIP containing **VoidCameraDOTOInjector.exe** and **VoidCameraDOTO.dll**.
 
 This is a separate tool from the [Dishonored 2 camera](https://github.com/AnticOwl/VoidCamera-Dishonored2/releases). Each one works only with its own game.
 
@@ -89,7 +89,7 @@ With the camera panel hidden and the game focused:
 <tr><td>Move very slowly</td><td><strong>Alt</strong></td></tr>
 <tr><td>Stop / resume game time</td><td><strong>Numpad 0</strong></td></tr>
 <tr><td>Advance one engine frame while time is stopped</td><td><strong>Page Up</strong></td></tr>
-<tr><td>Hide / restore game UI, markers and supported cutscene subtitles</td><td><strong>Delete</strong></td></tr>
+<tr><td>Hide / restore game UI, markers, cutscene subtitles, black bars, Skip prompt and dialogue choices</td><td><strong>Delete</strong></td></tr>
 <tr><td></td><td><strong></strong></td></tr>
 <tr><td>Add a path node</td><td><strong>F6</strong></td></tr>
 <tr><td>Insert a node after the selected node</td><td><strong>Shift + F6</strong></td></tr>
@@ -131,7 +131,9 @@ With **Gamepad** selected, the first connected XInput controller uses these cont
 
 Enable **Free camera** with **Insert**, then hide the panel with **F10** before moving. Use the Camera tab to choose the input device, lock the pose, set rotation speed, adjust vertical FOV, or edit the camera position and orientation numerically.
 
-**Numpad 0** toggles time stop. The camera can still move while the game simulation is paused. While paused, press **Page Up** to run one game frame; time stop remains enabled. **Delete** toggles the game UI, world markers and supported cutscene subtitles. Cinematic black bars and the **Skip** prompt are shader effects and are not controlled by this camera.
+**Numpad 0** toggles time stop. The camera can still move while the game simulation is paused. While paused, press **Page Up** to run one game frame; time stop remains enabled. **Delete** toggles the game UI, world markers, cutscene subtitles, the cutscene black bars, the **Skip** prompt and dialogue choices. It also works while time is stopped.
+
+To remove only the black bars and the **Skip** prompt and keep the rest of the game UI, enable **Always hide cutscene black bars + Skip prompt** in the Camera tab. The choice is saved.
 
 ### Camera path
 
@@ -222,7 +224,7 @@ Each session writes a log to `%LOCALAPPDATA%\VoidCamera\DOTO\VoidCamera.log`. Th
 If something does not work, close the game and send me that file with a short description of the problem.
 
 ## Note
-Cinematic black bars and Skip prompts are shader effects and are not controlled by Void Camera.
+Black bars that are part of a pre-rendered video cannot be removed.
 
 ## Credits
 * Banner image by **VAIN**
