@@ -111,7 +111,7 @@ This is the biggest update so far. Zero Dawn Remastered now has nearly everythin
 <table>
 <thead><tr><th scope="col">Feature</th><th scope="col">Zero Dawn Remastered</th><th scope="col">Forbidden West</th></tr></thead>
 <tbody>
-<tr><td>Lights</td><td>Photo mode</td><td>Photo mode</td></tr>
+<tr><td>Lights</td><td>Inside and outside photo mode</td><td>Inside and outside photo mode</td></tr>
 <tr><td>Manual exposure (EV)</td><td>Photo mode, <strong>Misc</strong> tab</td><td>Use <strong>Auto exposure</strong> on the Post process tab</td></tr>
 <tr><td>Poses and face</td><td>Any character, inside and outside photo mode</td><td>Any character, inside and outside photo mode</td></tr>
 <tr><td>Animations tab</td><td>Yes; Aloy gets the right weapon in photo mode</td><td>Yes; Aloy gets the right weapon, inside and outside photo mode</td></tr>
@@ -146,9 +146,9 @@ This is the biggest update so far. Zero Dawn Remastered now has nearly everythin
 
 1. Extract the **Horizon Light Studio and Poses 0.81** archive to a folder of your choice. Keep `HorizonLightStudio.exe`, `HorizonLightOverlay.dll` and `HorizonLightsRuntime.dll` together. If you have saved poses or presets, copy your old **poses**, **expressions**, **atmospherics**, **weather**, **postprocess**, **looks** and **armor** folders into it.
 2. Start the game and load a save. If an earlier version of Light Studio is already loaded, restart the game first.
-3. Enter photo mode. You only need it for lights and for the manual exposure in Zero Dawn Remastered. Posing, the sun and moon, the weather, the atmosphere and the post process work outside photo mode too.
+3. Enter photo mode if you like. You only need it for the manual exposure in Zero Dawn Remastered. Lights, posing, the sun and moon, the weather, the atmosphere and the post process work outside photo mode too.
 4. Run `HorizonLightStudio.exe` and return to the game window. The panel appears. Its header shows the game, the tool version and the build number.
-5. To use lights, open the **Lights** tab and look for **Ready** at the bottom. If the panel is waiting for a camera update, give the game focus and move the photo-mode camera slightly.
+5. To use lights, open the **Lights** tab and look for **Ready** at the bottom. If the panel is waiting for a camera update, give the game focus and move the camera slightly.
 
 The panel has seven tabs: **Lights**, **Poses**, **Directional light**, **Atmospherics**, **Weather**, **Post process** and **Misc**. Sections start closed: open the ones you need.
 
@@ -691,7 +691,7 @@ If the saved-pose list is empty, check the folder path displayed in the panel an
 - **Rain or snow doesn't change in photo mode:** it only changes while the game runs. Set it before you open photo mode.
 - **Bloom, lens ghosts or motion blur do nothing:** switch the effect on in the game's graphics settings first.
 - **A character is called Unnamed character:** the game has no name for them. You can pose them as usual.
-- **The light controls are grey:** enter native photo mode, focus the game window and wait for **Ready**. Check the game build against the table above.
+- **The light controls are grey:** focus the game window and wait for **Ready**. Check the game build against the table above.
 - **I lost a spot:** select its name, aim the camera at a nearby surface and click **Move to camera**. Back away to inspect the cone, or toggle **Enabled** to compare the surface lighting.
 - **The wireframe or bones appear in my screenshot:** press **F10** to hide the panel. The gizmos and bones disappear with it.
 - **A character will not move anymore:** you are still posing it. Select it in **Poses** and click **Release**, or use **Release All**. If nobody is moving, untick **Freeze everybody**.
