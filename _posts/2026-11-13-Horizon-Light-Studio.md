@@ -9,7 +9,7 @@ tags: Screenshooting
 
 Horizon Light Studio and Poses **0.81** adds a lighting and posing studio to both Horizon games. Place spotlights and omnidirectional lights and leave each one exactly where you put it. Pose anyone in the scene, body and face, inside or outside photo mode. Change the sun and moon, the weather, the sky and fog, and the look of the final picture. It's free.
 
-This guide was updated on **31 December 2026** for version 0.81 (build 116).
+This guide was updated on **31 December 2026** for version 0.81 (build 116). Build 116 fixes Aloy's appearance editing, which wasn't available in some situations.
 
 ### New in 0.81
 
@@ -398,7 +398,7 @@ The **Misc** tab has these options:
 
 - **Hero lights on:** the game keeps spot lights around Aloy that move with her. Untick this to remove them, so that only the sun, the scene and your own lights shape her face.
 - **More detailed textures further away:** uses the sharpest textures on distant ground and rocks. It can cause shimmering when the camera moves, so compare it on and off for your shot.
-- **Skin tone** (Forbidden West): changes Aloy's skin without posing her. She keeps it during the game until you reset it or close the game. The skin tone, brow and eye controls are there with every outfit and armor.
+- **Skin tone** (Forbidden West): changes Aloy's skin without posing her. She keeps it during the game until you reset it or close the game.
 - **Cinematic head** (Forbidden West): always shows Aloy's most detailed face, which the game normally only uses in cutscenes.
 - **Other hair color**, **Brow color** and the **eye colors** (Forbidden West): Aloy's colors, the same as on the [Face tab](#head).
 - **Full-size textures** (Forbidden West): loads Aloy's textures at full size, also outside photo mode. It's on by default for her.
