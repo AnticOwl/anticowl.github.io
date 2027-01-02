@@ -191,6 +191,8 @@ The **Post process** tab changes the game's own effects: **Color**, **Depth of f
 
 **Best detail** sets everything for a screenshot, **Game values** puts it back. Right-click a slider for the game's value.
 
+**Note:** the game's details are already at their highest, so these settings often change little or nothing. There is no guarantee that they work in every area of the game.
+
 <a id="hotsample"></a>
 ## Hotsampling
 
