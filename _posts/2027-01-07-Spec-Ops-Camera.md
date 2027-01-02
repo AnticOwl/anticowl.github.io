@@ -106,7 +106,7 @@ Every key can be changed in the [Settings](#keys) tab.
 
 Press **Insert** in a level and the camera detaches where the game camera is. Press **Insert** again to give the camera back to the game. The game gets no keyboard, mouse or controller input while you fly, so Walker stays where he is.
 
-* **XYZ** and **P / Y / R:** the position, and pitch, yaw and roll in degrees. Click a number, type a new one and press **Enter**, or drag it left and right. **Z** is the height.
+* **X / Y / Z** and **P / Y / R:** the position, and pitch, yaw and roll in degrees. Click a number, type a new one and press **Enter**, or drag it left and right. **Z** is the height.
 * **FOV:** a slider from 1 to 170 degrees. **Ctrl** + click lets you type it.
 * **Movement:** speeds for moving, looking, rolling and FOV.
 * **Smooth movement:** the camera speeds up and slows down gradually. Off by default.
